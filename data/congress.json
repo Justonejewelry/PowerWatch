@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 83,
+  "ptrs_with_trades": 82,
   "ptrs_unreadable": 20,
-  "ptrs_no_stock": 47,
-  "trades_found": 782,
+  "ptrs_no_stock": 48,
+  "trades_found": 747,
   "window_days": 120
  },
  "top_buys": [
@@ -92,15 +92,15 @@
   },
   {
    "symbol": "PG",
-   "count": 6,
+   "count": 7,
    "members": 4,
-   "est_value": 139500
+   "est_value": 147500
   },
   {
    "symbol": "HD",
-   "count": 6,
+   "count": 7,
    "members": 4,
-   "est_value": 72500
+   "est_value": 80500
   },
   {
    "symbol": "SOLS",
@@ -134,6 +134,39 @@
   }
  ],
  "recent_trades": [
+  {
+   "member": "David J. Taylor",
+   "state_dst": "OH02",
+   "symbol": "HD",
+   "type": "Sale",
+   "date": "2026-11-24",
+   "filed": "2026-11-29",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037919"
+  },
+  {
+   "member": "David J. Taylor",
+   "state_dst": "OH02",
+   "symbol": "LRCX",
+   "type": "Purchase",
+   "date": "2026-11-24",
+   "filed": "2026-11-29",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037919"
+  },
+  {
+   "member": "David J. Taylor",
+   "state_dst": "OH02",
+   "symbol": "PG",
+   "type": "Sale",
+   "date": "2026-11-24",
+   "filed": "2026-11-29",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037919"
+  },
   {
    "member": "Ed Case",
    "state_dst": "HI01",
@@ -760,39 +793,6 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20035563"
-  },
-  {
-   "member": "Pete Sessions",
-   "state_dst": "TX17",
-   "symbol": "LOW",
-   "type": "Sale",
-   "date": "2026-10-22",
-   "filed": "2026-10-27",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035563"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "CIEN",
-   "type": "Sale",
-   "date": "2026-10-21",
-   "filed": "2026-11-10",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035788"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "NOW",
-   "type": "Purchase",
-   "date": "2026-10-21",
-   "filed": "2026-11-10",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035788"
   }
  ]
 }
