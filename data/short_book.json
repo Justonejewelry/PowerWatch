@@ -3,12 +3,12 @@
  "paper": true,
  "starting_capital": 100.0,
  "created": "2026-11-15",
- "cash": 0.01,
- "realized_pnl": 0.0,
- "equity": 102.81,
- "unrealized_pnl": 2.81,
- "total_return_pct": 2.81,
- "win_rate_pct": null,
+ "cash": 0.0,
+ "realized_pnl": -2.19,
+ "equity": 96.73,
+ "unrealized_pnl": -1.08,
+ "total_return_pct": -3.27,
+ "win_rate_pct": 0.0,
  "positions": [
   {
    "symbol": "NMIH",
@@ -23,40 +23,16 @@
    "entry_fee_pct": null,
    "fee_known": false,
    "accrued_fee_drag": 0.0,
-   "current_price": 38.2,
-   "current_date": "2026-11-30",
-   "unrealized_pnl": 0.39,
-   "unrealized_pct": 1.16,
-   "market_value": 33.72,
-   "days_held": 16,
+   "current_price": 38.16,
+   "current_date": "2026-12-02",
+   "unrealized_pnl": 0.42,
+   "unrealized_pct": 1.27,
+   "market_value": 33.75,
+   "days_held": 17,
    "max_adverse_pct": 2.1,
    "below_sma50_seen": true,
    "stop_price": 46.38,
    "target_price": 28.9875
-  },
-  {
-   "symbol": "ALMR",
-   "issuer": "Alamar Biosciences, Inc.",
-   "entry_date": "2026-11-15",
-   "entry_price": 30.81,
-   "shares": 1.0818,
-   "notional": 33.33,
-   "tier": "aggressive",
-   "score": 4,
-   "reason": "1 insider sold $20.6M (up to 30.0% of a holding)",
-   "entry_fee_pct": null,
-   "fee_known": false,
-   "accrued_fee_drag": 0.0,
-   "current_price": 28.33,
-   "current_date": "2026-11-30",
-   "unrealized_pnl": 2.68,
-   "unrealized_pct": 8.05,
-   "market_value": 36.01,
-   "days_held": 16,
-   "max_adverse_pct": 0.0,
-   "below_sma50_seen": true,
-   "stop_price": 36.972,
-   "target_price": 23.1075
   },
   {
    "symbol": "APPN",
@@ -71,19 +47,66 @@
    "entry_fee_pct": null,
    "fee_known": false,
    "accrued_fee_drag": 0.0,
-   "current_price": 54.93,
-   "current_date": "2026-11-30",
-   "unrealized_pnl": -0.26,
-   "unrealized_pct": -0.77,
-   "market_value": 33.07,
-   "days_held": 16,
-   "max_adverse_pct": 2.97,
+   "current_price": 56.97,
+   "current_date": "2026-12-02",
+   "unrealized_pnl": -1.5,
+   "unrealized_pct": -4.51,
+   "market_value": 31.83,
+   "days_held": 17,
+   "max_adverse_pct": 4.51,
    "below_sma50_seen": false,
    "stop_price": 65.412,
    "target_price": 40.8825
+  },
+  {
+   "symbol": "ANF",
+   "issuer": "ABERCROMBIE & FITCH CO /DE/",
+   "entry_date": "2026-12-02",
+   "entry_price": 186.89,
+   "shares": 0.1667,
+   "notional": 31.15,
+   "tier": "aggressive",
+   "score": 7,
+   "reason": "6 insiders sold $14.1M (up to 61.7% of a holding)",
+   "entry_fee_pct": null,
+   "fee_known": false,
+   "accrued_fee_drag": 0.0,
+   "current_price": 186.89,
+   "current_date": "2026-12-02",
+   "unrealized_pnl": 0.0,
+   "unrealized_pct": 0.0,
+   "market_value": 31.15,
+   "days_held": 0,
+   "max_adverse_pct": 0.0,
+   "below_sma50_seen": false,
+   "stop_price": 224.268,
+   "target_price": 140.1675
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "symbol": "ALMR",
+   "issuer": "Alamar Biosciences, Inc.",
+   "entry_date": "2026-11-15",
+   "entry_price": 30.81,
+   "shares": 1.0818,
+   "notional": 33.33,
+   "tier": "aggressive",
+   "score": 4,
+   "reason": "1 insider sold $20.6M (up to 30.0% of a holding)",
+   "entry_fee_pct": null,
+   "fee_known": false,
+   "max_adverse_pct": 6.57,
+   "exit_date": "2026-12-02",
+   "exit_price": 32.835,
+   "exit_reason": "reclaimed 50-day \u2014 thesis dead",
+   "days_held": 17,
+   "gross_pnl": -2.19,
+   "fee_drag": 0.0,
+   "net_pnl": -2.19,
+   "return_pct": -6.57
+  }
+ ],
  "picks_history": [
   {
    "date": "2026-11-15",
@@ -184,7 +207,29 @@
    "picks": [],
    "exits": [],
    "note": "Book full \u2014 no free slots today."
+  },
+  {
+   "date": "2026-12-02",
+   "picks": [
+    {
+     "symbol": "ANF",
+     "issuer": "ABERCROMBIE & FITCH CO /DE/",
+     "tier": "aggressive",
+     "score": 7,
+     "entry_price": 186.89,
+     "notional": 31.15,
+     "reason": "6 insiders sold $14.1M (up to 61.7% of a holding)"
+    }
+   ],
+   "exits": [
+    {
+     "symbol": "ALMR",
+     "reason": "reclaimed 50-day \u2014 thesis dead",
+     "net_pnl": -2.19
+    }
+   ],
+   "note": ""
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
