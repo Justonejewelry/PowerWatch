@@ -5,9 +5,9 @@
  "created": "2026-11-15",
  "cash": 0.0,
  "realized_pnl": -2.19,
- "equity": 96.73,
- "unrealized_pnl": -1.08,
- "total_return_pct": -3.27,
+ "equity": 99.43,
+ "unrealized_pnl": 1.62,
+ "total_return_pct": -0.57,
  "win_rate_pct": 0.0,
  "positions": [
   {
@@ -23,12 +23,12 @@
    "entry_fee_pct": null,
    "fee_known": false,
    "accrued_fee_drag": 0.0,
-   "current_price": 38.16,
-   "current_date": "2026-12-02",
-   "unrealized_pnl": 0.42,
-   "unrealized_pct": 1.27,
-   "market_value": 33.75,
-   "days_held": 17,
+   "current_price": 37.2,
+   "current_date": "2026-12-03",
+   "unrealized_pnl": 1.25,
+   "unrealized_pct": 3.75,
+   "market_value": 34.58,
+   "days_held": 18,
    "max_adverse_pct": 2.1,
    "below_sma50_seen": true,
    "stop_price": 46.38,
@@ -47,13 +47,13 @@
    "entry_fee_pct": null,
    "fee_known": false,
    "accrued_fee_drag": 0.0,
-   "current_price": 56.97,
-   "current_date": "2026-12-02",
-   "unrealized_pnl": -1.5,
-   "unrealized_pct": -4.51,
-   "market_value": 31.83,
-   "days_held": 17,
-   "max_adverse_pct": 4.51,
+   "current_price": 56.31,
+   "current_date": "2026-12-03",
+   "unrealized_pnl": -1.1,
+   "unrealized_pct": -3.3,
+   "market_value": 32.23,
+   "days_held": 18,
+   "max_adverse_pct": 5.83,
    "below_sma50_seen": false,
    "stop_price": 65.412,
    "target_price": 40.8825
@@ -71,13 +71,13 @@
    "entry_fee_pct": null,
    "fee_known": false,
    "accrued_fee_drag": 0.0,
-   "current_price": 186.89,
-   "current_date": "2026-12-02",
-   "unrealized_pnl": 0.0,
-   "unrealized_pct": 0.0,
-   "market_value": 31.15,
-   "days_held": 0,
-   "max_adverse_pct": 0.0,
+   "current_price": 178.06,
+   "current_date": "2026-12-03",
+   "unrealized_pnl": 1.47,
+   "unrealized_pct": 4.72,
+   "market_value": 32.62,
+   "days_held": 1,
+   "max_adverse_pct": 0.12,
    "below_sma50_seen": false,
    "stop_price": 224.268,
    "target_price": 140.1675
@@ -229,7 +229,13 @@
     }
    ],
    "note": ""
+  },
+  {
+   "date": "2026-12-03",
+   "picks": [],
+   "exits": [],
+   "note": "Book full \u2014 no free slots today."
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }

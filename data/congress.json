@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 82,
-  "ptrs_unreadable": 20,
+  "ptrs_with_trades": 83,
+  "ptrs_unreadable": 19,
   "ptrs_no_stock": 48,
-  "trades_found": 811,
+  "trades_found": 812,
   "window_days": 120
  },
  "top_buys": [
@@ -166,6 +166,17 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20037919"
+  },
+  {
+   "member": "Debbie Dingell",
+   "state_dst": "MI06",
+   "symbol": "KO",
+   "type": "Sale",
+   "date": "2026-11-23",
+   "filed": "2026-12-02",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20035601"
   },
   {
    "member": "Ed Case",
@@ -765,17 +776,6 @@
    "member": "William R. Keating",
    "state_dst": "MA09",
    "symbol": "NOW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "TMO",
    "type": "Sale",
    "date": "2026-11-06",
    "filed": "2026-12-01",
