@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
@@ -92,9 +92,9 @@
   },
   {
    "symbol": "PG",
-   "count": 8,
+   "count": 7,
    "members": 5,
-   "est_value": 155500
+   "est_value": 147500
   },
   {
    "symbol": "HD",
@@ -121,13 +121,13 @@
    "est_value": 56500
   },
   {
-   "symbol": "SOLS",
-   "count": 4,
+   "symbol": "PEP",
+   "count": 3,
    "members": 3,
-   "est_value": 32000
+   "est_value": 48500
   },
   {
-   "symbol": "PEP",
+   "symbol": "DIS",
    "count": 3,
    "members": 3,
    "est_value": 48500

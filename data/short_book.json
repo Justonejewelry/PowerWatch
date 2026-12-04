@@ -28,7 +28,7 @@
    "unrealized_pnl": 1.25,
    "unrealized_pct": 3.75,
    "market_value": 34.58,
-   "days_held": 18,
+   "days_held": 19,
    "max_adverse_pct": 2.1,
    "below_sma50_seen": true,
    "stop_price": 46.38,
@@ -52,7 +52,7 @@
    "unrealized_pnl": -1.1,
    "unrealized_pct": -3.3,
    "market_value": 32.23,
-   "days_held": 18,
+   "days_held": 19,
    "max_adverse_pct": 5.83,
    "below_sma50_seen": false,
    "stop_price": 65.412,
@@ -76,7 +76,7 @@
    "unrealized_pnl": 1.47,
    "unrealized_pct": 4.72,
    "market_value": 32.62,
-   "days_held": 1,
+   "days_held": 2,
    "max_adverse_pct": 0.12,
    "below_sma50_seen": false,
    "stop_price": 224.268,
@@ -235,7 +235,13 @@
    "picks": [],
    "exits": [],
    "note": "Book full \u2014 no free slots today."
+  },
+  {
+   "date": "2026-12-04",
+   "picks": [],
+   "exits": [],
+   "note": "Book full \u2014 no free slots today."
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
