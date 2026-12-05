@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 83,
+  "ptrs_with_trades": 81,
   "ptrs_unreadable": 19,
-  "ptrs_no_stock": 48,
-  "trades_found": 812,
+  "ptrs_no_stock": 50,
+  "trades_found": 790,
   "window_days": 120
  },
  "top_buys": [
@@ -53,6 +53,12 @@
    "est_value": 97000
   },
   {
+   "symbol": "PEP",
+   "count": 4,
+   "members": 2,
+   "est_value": 56500
+  },
+  {
    "symbol": "MCD",
    "count": 4,
    "members": 2,
@@ -75,12 +81,6 @@
    "count": 3,
    "members": 2,
    "est_value": 115500
-  },
-  {
-   "symbol": "LIN",
-   "count": 3,
-   "members": 2,
-   "est_value": 73000
   }
  ],
  "top_sells": [
@@ -179,6 +179,28 @@
    "doc_id": "20035601"
   },
   {
+   "member": "Harriet Hageman",
+   "state_dst": "WY00",
+   "symbol": "LLY",
+   "type": "Purchase",
+   "date": "2026-11-17",
+   "filed": "2026-12-03",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037952"
+  },
+  {
+   "member": "Harriet Hageman",
+   "state_dst": "WY00",
+   "symbol": "MRVL",
+   "type": "Sale",
+   "date": "2026-11-17",
+   "filed": "2026-12-03",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037952"
+  },
+  {
    "member": "Ed Case",
    "state_dst": "HI01",
    "symbol": "AAPL",
@@ -199,6 +221,50 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20036875"
+  },
+  {
+   "member": "Harriet Hageman",
+   "state_dst": "WY00",
+   "symbol": "CVS",
+   "type": "Sale",
+   "date": "2026-11-09",
+   "filed": "2026-12-03",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037952"
+  },
+  {
+   "member": "Harriet Hageman",
+   "state_dst": "WY00",
+   "symbol": "CVS",
+   "type": "Sale",
+   "date": "2026-11-09",
+   "filed": "2026-12-03",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20037952"
+  },
+  {
+   "member": "Harriet Hageman",
+   "state_dst": "WY00",
+   "symbol": "PEP",
+   "type": "Purchase",
+   "date": "2026-11-09",
+   "filed": "2026-12-03",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20037952"
+  },
+  {
+   "member": "Harriet Hageman",
+   "state_dst": "WY00",
+   "symbol": "PEP",
+   "type": "Purchase",
+   "date": "2026-11-09",
+   "filed": "2026-12-03",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037952"
   },
   {
    "member": "James French Hill",
@@ -721,72 +787,6 @@
    "member": "William R. Keating",
    "state_dst": "MA09",
    "symbol": "PEP",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "PNC",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "PG",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "QCOM",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "NOW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "NOW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "TMO",
    "type": "Sale",
    "date": "2026-11-06",
    "filed": "2026-12-01",
