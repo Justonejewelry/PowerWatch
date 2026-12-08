@@ -48768,34 +48768,6 @@
    "owner": "Rogers Campbell",
    "role": "Chief Medical Officer",
    "is_ceo_cfo": false,
-   "date": "2026-10-22",
-   "shares": 5654.0,
-   "price": 55.01,
-   "value": 311027,
-   "post_shares": 11308.0,
-   "plan10b51": true,
-   "key": "HTFL|Rogers Campbell|2026-10-22|5654.0|55.01"
-  },
-  {
-   "symbol": "HTFL",
-   "issuer": "Heartflow, Inc.",
-   "owner": "Rogers Campbell",
-   "role": "Chief Medical Officer",
-   "is_ceo_cfo": false,
-   "date": "2026-10-22",
-   "shares": 6503.0,
-   "price": 55.01,
-   "value": 357730,
-   "post_shares": 13006.0,
-   "plan10b51": true,
-   "key": "HTFL|Rogers Campbell|2026-10-22|6503.0|55.01"
-  },
-  {
-   "symbol": "HTFL",
-   "issuer": "Heartflow, Inc.",
-   "owner": "Rogers Campbell",
-   "role": "Chief Medical Officer",
-   "is_ceo_cfo": false,
    "date": "2026-11-17",
    "shares": 24188.0,
    "price": 46.39,
@@ -52667,34 +52639,6 @@
    "post_shares": 301719.0,
    "plan10b51": false,
    "key": "ENPH|Rodgers Thurman J|2026-11-18|9338.0|23.2606"
-  },
-  {
-   "symbol": "HTFL",
-   "issuer": "Heartflow, Inc.",
-   "owner": "Rogers Campbell",
-   "role": "Chief Medical Officer",
-   "is_ceo_cfo": false,
-   "date": "2026-10-22",
-   "shares": 5654.0,
-   "price": 55.01,
-   "value": 311027,
-   "post_shares": 11308.0,
-   "plan10b51": true,
-   "key": "HTFL|Rogers Campbell|2026-10-22|5654.0|55.01"
-  },
-  {
-   "symbol": "HTFL",
-   "issuer": "Heartflow, Inc.",
-   "owner": "Rogers Campbell",
-   "role": "Chief Medical Officer",
-   "is_ceo_cfo": false,
-   "date": "2026-10-22",
-   "shares": 6503.0,
-   "price": 55.01,
-   "value": 357730,
-   "post_shares": 13006.0,
-   "plan10b51": true,
-   "key": "HTFL|Rogers Campbell|2026-10-22|6503.0|55.01"
   },
   {
    "symbol": "HTFL",
@@ -161044,5 +160988,5 @@
   }
  ],
  "borrow_history": {},
- "updated": "2026-12-05"
+ "updated": "2026-12-08"
 }

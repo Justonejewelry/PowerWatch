@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 81,
-  "ptrs_unreadable": 19,
+  "ptrs_with_trades": 82,
+  "ptrs_unreadable": 18,
   "ptrs_no_stock": 50,
-  "trades_found": 790,
+  "trades_found": 788,
   "window_days": 120
  },
  "top_buys": [
@@ -15,6 +15,12 @@
    "count": 5,
    "members": 4,
    "est_value": 64500
+  },
+  {
+   "symbol": "PG",
+   "count": 6,
+   "members": 3,
+   "est_value": 48000
   },
   {
    "symbol": "NVDA",
@@ -29,10 +35,10 @@
    "est_value": 407000
   },
   {
-   "symbol": "PG",
+   "symbol": "MCD",
    "count": 5,
    "members": 3,
-   "est_value": 40000
+   "est_value": 107000
   },
   {
    "symbol": "HD",
@@ -57,12 +63,6 @@
    "count": 4,
    "members": 2,
    "est_value": 56500
-  },
-  {
-   "symbol": "MCD",
-   "count": 4,
-   "members": 2,
-   "est_value": 32000
   },
   {
    "symbol": "AAPL",
@@ -179,6 +179,17 @@
    "doc_id": "20035601"
   },
   {
+   "member": "Mike Kelly",
+   "state_dst": "PA16",
+   "symbol": "MCD",
+   "type": "Purchase",
+   "date": "2026-11-18",
+   "filed": "2026-12-04",
+   "amount_range": "$50,001 - $100,000",
+   "est_value": 75000,
+   "doc_id": "20037961"
+  },
+  {
    "member": "Harriet Hageman",
    "state_dst": "WY00",
    "symbol": "LLY",
@@ -201,6 +212,17 @@
    "doc_id": "20037952"
   },
   {
+   "member": "Lloyd Doggett",
+   "state_dst": "TX37",
+   "symbol": "PG",
+   "type": "Purchase",
+   "date": "2026-11-16",
+   "filed": "2026-12-04",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037960"
+  },
+  {
    "member": "Ed Case",
    "state_dst": "HI01",
    "symbol": "AAPL",
@@ -210,6 +232,17 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20036891"
+  },
+  {
+   "member": "Mike Kelly",
+   "state_dst": "PA16",
+   "symbol": "MCD",
+   "type": "Sale",
+   "date": "2026-11-12",
+   "filed": "2026-12-04",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037961"
   },
   {
    "member": "Kevin Hern",
@@ -754,39 +787,6 @@
    "member": "William R. Keating",
    "state_dst": "MA09",
    "symbol": "NOC",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "PANW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "PANW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "PEP",
    "type": "Sale",
    "date": "2026-11-06",
    "filed": "2026-12-01",
