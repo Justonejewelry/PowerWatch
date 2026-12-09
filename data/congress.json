@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 82,
+  "ptrs_with_trades": 84,
   "ptrs_unreadable": 18,
-  "ptrs_no_stock": 50,
-  "trades_found": 788,
+  "ptrs_no_stock": 48,
+  "trades_found": 790,
   "window_days": 120
  },
  "top_buys": [
@@ -127,10 +127,10 @@
    "est_value": 48500
   },
   {
-   "symbol": "DIS",
-   "count": 3,
-   "members": 3,
-   "est_value": 48500
+   "symbol": "ACN",
+   "count": 6,
+   "members": 2,
+   "est_value": 97000
   }
  ],
  "recent_trades": [
@@ -210,6 +210,17 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20037952"
+  },
+  {
+   "member": "Daniel Goldman",
+   "state_dst": "NY10",
+   "symbol": "TBLA",
+   "type": "Sale",
+   "date": "2026-11-16",
+   "filed": "2026-12-07",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037942"
   },
   {
    "member": "Lloyd Doggett",
@@ -770,17 +781,6 @@
    "filed": "2026-12-01",
    "amount_range": "$15,001 - $50,000",
    "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "NOC",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
    "doc_id": "20035340"
   },
   {
