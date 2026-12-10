@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "version": 2,
  "legs": {
   "insider_sells": {
@@ -9,7 +9,7 @@
    ],
    "filings_scanned": 931,
    "sell_txns_in_window": 11499,
-   "clusters_found": 696,
+   "clusters_found": 694,
    "note": "SEC Form 4 code-S sales, 10b5-1 excluded, rolling 30-day cluster window. Confirmation only \u2014 never a standalone trigger (report \u00a71)."
   },
   "finra_short_interest": {
@@ -26,8 +26,8 @@
   },
   "threshold_list": {
    "status": "live",
-   "date": "2026-12-08",
-   "count": 98,
+   "date": "2026-12-09",
+   "count": 97,
    "note": "Reg SHO threshold list: >=10k shares failed AND >=0.5% of shares outstanding for 5 consecutive settlement days. Risk flag only \u2014 persistent fails historically precede POSITIVE returns (report \u00a72)."
   },
   "prices": {
@@ -87,16 +87,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 68.13,
-    "sma50": 62.76,
+    "price": 67.88,
+    "sma50": 63.04,
     "sma50_rising": true,
-    "vs_sma50_pct": 8.6,
-    "vs_sma200_pct": 29.7,
-    "rsi": 59.4,
+    "vs_sma50_pct": 7.7,
+    "vs_sma200_pct": 29.0,
+    "rsi": 58.2,
     "rsi70_streak": 0,
-    "mom_1m_pct": 4.8,
-    "mom_3m_pct": 23.9,
-    "mom_6m_pct": 50.1,
+    "mom_1m_pct": 3.8,
+    "mom_3m_pct": 23.0,
+    "mom_6m_pct": 47.1,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -190,16 +190,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 179.5,
-    "sma50": 156.93,
+    "price": 174.53,
+    "sma50": 157.75,
     "sma50_rising": true,
-    "vs_sma50_pct": 14.4,
-    "vs_sma200_pct": 58.6,
-    "rsi": 59.6,
+    "vs_sma50_pct": 10.6,
+    "vs_sma200_pct": 53.7,
+    "rsi": 55.6,
     "rsi70_streak": 0,
-    "mom_1m_pct": 20.0,
-    "mom_3m_pct": 18.0,
-    "mom_6m_pct": 114.5,
+    "mom_1m_pct": 14.2,
+    "mom_3m_pct": 22.1,
+    "mom_6m_pct": 104.5,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -286,16 +286,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 3.14,
-    "sma50": 4.04,
+    "price": 3.21,
+    "sma50": 4.0,
     "sma50_rising": false,
-    "vs_sma50_pct": -22.2,
-    "vs_sma200_pct": -40.9,
-    "rsi": 38.3,
+    "vs_sma50_pct": -19.7,
+    "vs_sma200_pct": -39.3,
+    "rsi": 40.3,
     "rsi70_streak": 0,
-    "mom_1m_pct": -29.3,
-    "mom_3m_pct": -42.9,
-    "mom_6m_pct": -41.0,
+    "mom_1m_pct": -33.3,
+    "mom_3m_pct": -41.1,
+    "mom_6m_pct": -36.4,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -315,7 +315,7 @@
     {
      "gate": "tradability",
      "status": "block",
-     "detail": "price $3.14 < $5 \u2014 outside the tradable short book"
+     "detail": "price $3.21 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -453,16 +453,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 2.85,
+    "price": 2.8,
     "sma50": 2.06,
     "sma50_rising": false,
-    "vs_sma50_pct": 38.2,
-    "vs_sma200_pct": -33.0,
-    "rsi": 69.3,
+    "vs_sma50_pct": 35.6,
+    "vs_sma200_pct": -34.0,
+    "rsi": 67.8,
     "rsi70_streak": 0,
-    "mom_1m_pct": 37.3,
-    "mom_3m_pct": -25.4,
-    "mom_6m_pct": -55.5,
+    "mom_1m_pct": 30.8,
+    "mom_3m_pct": -22.0,
+    "mom_6m_pct": -52.1,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -482,7 +482,7 @@
     {
      "gate": "tradability",
      "status": "block",
-     "detail": "price $2.85 < $5 \u2014 outside the tradable short book"
+     "detail": "price $2.8 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -495,45 +495,40 @@
    "squeeze_detail": []
   },
   {
-   "symbol": "AJG",
-   "issuer": "Arthur J. Gallagher & Co.",
+   "symbol": "ACGL",
+   "issuer": "ARCH CAPITAL GROUP LTD.",
    "score": 5,
    "insider": {
-    "score": 5,
+    "score": 3,
     "detail": {
-     "cluster_ge3": true,
+     "cluster_ge3": false,
      "opportunistic": null,
-     "big_pct_of_holdings": false,
+     "big_pct_of_holdings": true,
      "value_ge_250k": true,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": true
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
     },
     "cluster": {
-     "symbol": "AJG",
-     "issuer": "Arthur J. Gallagher & Co.",
-     "n_insiders": 3,
-     "total_value": 11504795,
-     "max_pct_holdings_sold": 19.8,
-     "any_ceo_cfo": true,
+     "symbol": "ACGL",
+     "issuer": "ARCH CAPITAL GROUP LTD.",
+     "n_insiders": 2,
+     "total_value": 24786259,
+     "max_pct_holdings_sold": 82.7,
+     "any_ceo_cfo": false,
      "sellers": [
       {
-       "owner": "Bay Walter D.",
-       "role": "General Counsel",
-       "value": 5112700
+       "owner": "PASQUESI JOHN M",
+       "role": "Director",
+       "value": 19504361
       },
       {
-       "owner": "HOWELL DOUGLAS K",
-       "role": "VP & Chief Financial Officer",
-       "value": 4269198
-      },
-      {
-       "owner": "Pesch Michael Robert",
-       "role": "Vice President",
-       "value": 2122897
+       "owner": "Rajeh Maamoun",
+       "role": "President, Arch Capital Group",
+       "value": 5281898
       }
      ],
-     "first_date": "2026-11-13",
-     "last_date": "2026-11-25"
+     "first_date": "2026-11-10",
+     "last_date": "2026-11-20"
     }
    },
    "si": null,
@@ -544,18 +539,18 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 289.47,
-    "sma50": 266.09,
+    "price": 103.64,
+    "sma50": 103.79,
     "sma50_rising": true,
-    "vs_sma50_pct": 8.8,
-    "vs_sma200_pct": 21.4,
-    "rsi": 58.6,
+    "vs_sma50_pct": -0.1,
+    "vs_sma200_pct": 5.3,
+    "rsi": 40.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": 2.8,
-    "mom_3m_pct": 18.5,
-    "mom_6m_pct": 33.4,
-    "extended_context": true,
-    "breakdown": false,
+    "mom_1m_pct": -4.1,
+    "mom_3m_pct": 7.7,
+    "mom_6m_pct": 13.5,
+    "extended_context": false,
+    "breakdown": true,
     "breakdown_volume_surge": false,
     "ttm_squeeze_on": false
    },
@@ -572,8 +567,8 @@
     },
     {
      "gate": "trend",
-     "status": "block",
-     "detail": "price above a RISING 50-day average \u2014 never short strength"
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
     },
     {
      "gate": "catalyst",
@@ -581,7 +576,7 @@
      "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
     }
    ],
-   "status": "blocked",
+   "status": "watch",
    "squeeze_score": 0,
    "squeeze_detail": []
   },
@@ -635,16 +630,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 3.0,
-    "sma50": 2.3,
+    "price": 3.11,
+    "sma50": 2.32,
     "sma50_rising": true,
-    "vs_sma50_pct": 30.7,
-    "vs_sma200_pct": 41.5,
-    "rsi": 61.5,
+    "vs_sma50_pct": 34.1,
+    "vs_sma200_pct": 46.4,
+    "rsi": 64.2,
     "rsi70_streak": 0,
-    "mom_1m_pct": 31.0,
-    "mom_3m_pct": 32.2,
-    "mom_6m_pct": 84.0,
+    "mom_1m_pct": 26.4,
+    "mom_3m_pct": 45.3,
+    "mom_6m_pct": 104.6,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -664,7 +659,7 @@
     {
      "gate": "tradability",
      "status": "block",
-     "detail": "price $3.0 < $5 \u2014 outside the tradable short book"
+     "detail": "price $3.11 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -731,16 +726,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 76.95,
-    "sma50": 79.88,
+    "price": 77.32,
+    "sma50": 79.73,
     "sma50_rising": false,
-    "vs_sma50_pct": -3.7,
-    "vs_sma200_pct": 1.3,
-    "rsi": 48.0,
+    "vs_sma50_pct": -3.0,
+    "vs_sma200_pct": 1.8,
+    "rsi": 48.6,
     "rsi70_streak": 0,
-    "mom_1m_pct": 3.2,
-    "mom_3m_pct": -5.4,
-    "mom_6m_pct": -0.1,
+    "mom_1m_pct": -4.2,
+    "mom_3m_pct": -3.7,
+    "mom_6m_pct": 3.6,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -822,16 +817,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 80.85,
-    "sma50": 86.66,
+    "price": 83.9,
+    "sma50": 86.45,
     "sma50_rising": false,
-    "vs_sma50_pct": -6.7,
-    "vs_sma200_pct": -13.9,
-    "rsi": 46.4,
+    "vs_sma50_pct": -2.9,
+    "vs_sma200_pct": -10.5,
+    "rsi": 51.3,
     "rsi70_streak": 0,
-    "mom_1m_pct": -13.1,
-    "mom_3m_pct": -25.5,
-    "mom_6m_pct": -4.2,
+    "mom_1m_pct": -15.6,
+    "mom_3m_pct": -19.2,
+    "mom_6m_pct": 6.9,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -913,16 +908,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 37.56,
-    "sma50": 39.93,
+    "price": 37.33,
+    "sma50": 39.86,
     "sma50_rising": false,
-    "vs_sma50_pct": -5.9,
-    "vs_sma200_pct": -6.7,
-    "rsi": 37.8,
+    "vs_sma50_pct": -6.3,
+    "vs_sma200_pct": -7.2,
+    "rsi": 36.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": -3.8,
-    "mom_3m_pct": -15.4,
-    "mom_6m_pct": 2.5,
+    "mom_1m_pct": -4.0,
+    "mom_3m_pct": -15.5,
+    "mom_6m_pct": 0.8,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -996,16 +991,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 184.04,
-    "sma50": 175.47,
+    "price": 182.74,
+    "sma50": 175.63,
     "sma50_rising": true,
-    "vs_sma50_pct": 4.9,
-    "vs_sma200_pct": 29.6,
-    "rsi": 58.1,
+    "vs_sma50_pct": 4.0,
+    "vs_sma200_pct": 28.4,
+    "rsi": 56.0,
     "rsi70_streak": 0,
-    "mom_1m_pct": 5.3,
-    "mom_3m_pct": 27.1,
-    "mom_6m_pct": 35.8,
+    "mom_1m_pct": 1.4,
+    "mom_3m_pct": 27.7,
+    "mom_6m_pct": 38.8,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1077,16 +1072,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 67.21,
-    "sma50": 65.75,
+    "price": 66.39,
+    "sma50": 65.8,
     "sma50_rising": true,
-    "vs_sma50_pct": 2.2,
-    "vs_sma200_pct": 25.7,
-    "rsi": 52.5,
+    "vs_sma50_pct": 0.9,
+    "vs_sma200_pct": 23.9,
+    "rsi": 47.7,
     "rsi70_streak": 0,
-    "mom_1m_pct": -1.7,
-    "mom_3m_pct": 8.7,
-    "mom_6m_pct": 52.7,
+    "mom_1m_pct": -4.1,
+    "mom_3m_pct": 8.2,
+    "mom_6m_pct": 48.0,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1160,16 +1155,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 321.71,
-    "sma50": 295.25,
+    "price": 321.89,
+    "sma50": 296.45,
     "sma50_rising": true,
-    "vs_sma50_pct": 9.0,
-    "vs_sma200_pct": 28.8,
-    "rsi": 65.5,
+    "vs_sma50_pct": 8.6,
+    "vs_sma200_pct": 28.5,
+    "rsi": 65.7,
     "rsi70_streak": 0,
-    "mom_1m_pct": 6.1,
-    "mom_3m_pct": 21.3,
-    "mom_6m_pct": 39.2,
+    "mom_1m_pct": 6.6,
+    "mom_3m_pct": 20.4,
+    "mom_6m_pct": 39.3,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1246,16 +1241,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 120.47,
-    "sma50": 120.02,
+    "price": 121.66,
+    "sma50": 120.2,
     "sma50_rising": true,
-    "vs_sma50_pct": 0.4,
-    "vs_sma200_pct": 11.4,
-    "rsi": 47.1,
+    "vs_sma50_pct": 1.2,
+    "vs_sma200_pct": 12.4,
+    "rsi": 50.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": -3.1,
-    "mom_3m_pct": 1.0,
-    "mom_6m_pct": 30.0,
+    "mom_1m_pct": -0.6,
+    "mom_3m_pct": 2.6,
+    "mom_6m_pct": 30.6,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1329,16 +1324,16 @@
    "congress_sells": null,
    "on_threshold_list": true,
    "tech": {
-    "price": 8.85,
-    "sma50": 9.46,
+    "price": 9.72,
+    "sma50": 9.41,
     "sma50_rising": false,
-    "vs_sma50_pct": -6.5,
-    "vs_sma200_pct": -22.8,
-    "rsi": 53.6,
+    "vs_sma50_pct": 3.3,
+    "vs_sma200_pct": -15.1,
+    "rsi": 59.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": -10.6,
-    "mom_3m_pct": -33.0,
-    "mom_6m_pct": -14.0,
+    "mom_1m_pct": 10.7,
+    "mom_3m_pct": -24.1,
+    "mom_6m_pct": -5.5,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1370,6 +1365,99 @@
    "squeeze_score": 1,
    "squeeze_detail": [
     "on Reg SHO threshold list (settlement stress)"
+   ]
+  },
+  {
+   "symbol": "AJG",
+   "issuer": "Arthur J. Gallagher & Co.",
+   "score": 4,
+   "insider": {
+    "score": 4,
+    "detail": {
+     "cluster_ge3": true,
+     "opportunistic": null,
+     "big_pct_of_holdings": false,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": true
+    },
+    "cluster": {
+     "symbol": "AJG",
+     "issuer": "Arthur J. Gallagher & Co.",
+     "n_insiders": 3,
+     "total_value": 11504795,
+     "max_pct_holdings_sold": 19.8,
+     "any_ceo_cfo": true,
+     "sellers": [
+      {
+       "owner": "Bay Walter D.",
+       "role": "General Counsel",
+       "value": 5112700
+      },
+      {
+       "owner": "HOWELL DOUGLAS K",
+       "role": "VP & Chief Financial Officer",
+       "value": 4269198
+      },
+      {
+       "owner": "Pesch Michael Robert",
+       "role": "Vice President",
+       "value": 2122897
+      }
+     ],
+     "first_date": "2026-11-13",
+     "last_date": "2026-11-25"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 283.75,
+    "sma50": 267.21,
+    "sma50_rising": true,
+    "vs_sma50_pct": 6.2,
+    "vs_sma200_pct": 18.8,
+    "rsi": 52.5,
+    "rsi70_streak": 0,
+    "mom_1m_pct": 1.1,
+    "mom_3m_pct": 16.6,
+    "mom_6m_pct": 28.9,
+    "extended_context": false,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": true
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "blocked",
+   "squeeze_score": 0,
+   "squeeze_detail": [
+    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
    ]
   },
   {
@@ -1427,104 +1515,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 181.2,
-    "sma50": 259.88,
+    "price": 192.18,
+    "sma50": 256.57,
     "sma50_rising": false,
-    "vs_sma50_pct": -30.3,
-    "vs_sma200_pct": -30.9,
-    "rsi": 39.5,
+    "vs_sma50_pct": -25.1,
+    "vs_sma200_pct": -26.8,
+    "rsi": 42.9,
     "rsi70_streak": 0,
-    "mom_1m_pct": -5.0,
-    "mom_3m_pct": -39.7,
-    "mom_6m_pct": -47.0,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": true
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "watch",
-   "squeeze_score": 0,
-   "squeeze_detail": [
-    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
-   ]
-  },
-  {
-   "symbol": "ALMR",
-   "issuer": "Alamar Biosciences, Inc.",
-   "score": 4,
-   "insider": {
-    "score": 4,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "ALMR",
-     "issuer": "Alamar Biosciences, Inc.",
-     "n_insiders": 2,
-     "total_value": 71579196,
-     "max_pct_holdings_sold": 54.5,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Qiming Corporate GP VI, Ltd.",
-       "role": "10% owner",
-       "value": 57001268
-      },
-      {
-       "owner": "Naclerio Nicholas",
-       "role": "Director",
-       "value": 14577928
-      }
-     ],
-     "first_date": "2026-11-11",
-     "last_date": "2026-12-01"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 31.22,
-    "sma50": 29.91,
-    "sma50_rising": false,
-    "vs_sma50_pct": 4.4,
-    "vs_sma200_pct": null,
-    "rsi": 53.1,
-    "rsi70_streak": 0,
-    "mom_1m_pct": 11.3,
-    "mom_3m_pct": 7.8,
-    "mom_6m_pct": 55.1,
+    "mom_1m_pct": -11.4,
+    "mom_3m_pct": -32.5,
+    "mom_6m_pct": -41.9,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1608,16 +1608,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 43.95,
-    "sma50": 44.29,
+    "price": 43.86,
+    "sma50": 44.32,
     "sma50_rising": true,
-    "vs_sma50_pct": -0.8,
-    "vs_sma200_pct": 2.7,
-    "rsi": 45.7,
+    "vs_sma50_pct": -1.0,
+    "vs_sma200_pct": 2.6,
+    "rsi": 45.1,
     "rsi70_streak": 0,
-    "mom_1m_pct": -2.1,
-    "mom_3m_pct": 1.9,
-    "mom_6m_pct": 13.2,
+    "mom_1m_pct": -2.8,
+    "mom_3m_pct": 2.0,
+    "mom_6m_pct": 14.9,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1689,16 +1689,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 235.65,
-    "sma50": 241.6,
+    "price": 236.94,
+    "sma50": 241.33,
     "sma50_rising": false,
-    "vs_sma50_pct": -2.5,
-    "vs_sma200_pct": 0.1,
-    "rsi": 48.0,
+    "vs_sma50_pct": -1.8,
+    "vs_sma200_pct": 0.6,
+    "rsi": 49.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": 3.1,
-    "mom_3m_pct": -0.3,
-    "mom_6m_pct": 2.5,
+    "mom_1m_pct": -0.5,
+    "mom_3m_pct": 1.2,
+    "mom_6m_pct": 6.8,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1770,16 +1770,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 22.74,
-    "sma50": 20.88,
+    "price": 22.66,
+    "sma50": 20.93,
     "sma50_rising": true,
-    "vs_sma50_pct": 8.9,
-    "vs_sma200_pct": 36.2,
-    "rsi": 61.0,
+    "vs_sma50_pct": 8.3,
+    "vs_sma200_pct": 35.4,
+    "rsi": 60.0,
     "rsi70_streak": 0,
-    "mom_1m_pct": 12.9,
-    "mom_3m_pct": 31.8,
-    "mom_6m_pct": 54.8,
+    "mom_1m_pct": 6.5,
+    "mom_3m_pct": 34.3,
+    "mom_6m_pct": 47.9,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1861,16 +1861,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 10.83,
-    "sma50": 12.18,
+    "price": 10.7,
+    "sma50": 12.13,
     "sma50_rising": false,
-    "vs_sma50_pct": -11.1,
-    "vs_sma200_pct": 10.6,
-    "rsi": 40.0,
+    "vs_sma50_pct": -11.8,
+    "vs_sma200_pct": 9.0,
+    "rsi": 38.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": -9.1,
-    "mom_3m_pct": -12.0,
-    "mom_6m_pct": 27.4,
+    "mom_1m_pct": -14.1,
+    "mom_3m_pct": -16.3,
+    "mom_6m_pct": 27.1,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1942,16 +1942,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 56.95,
-    "sma50": 48.55,
+    "price": 55.34,
+    "sma50": 48.95,
     "sma50_rising": true,
-    "vs_sma50_pct": 17.3,
-    "vs_sma200_pct": 75.4,
-    "rsi": 60.0,
+    "vs_sma50_pct": 13.1,
+    "vs_sma200_pct": 69.7,
+    "rsi": 55.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": 10.4,
-    "mom_3m_pct": 66.3,
-    "mom_6m_pct": 136.8,
+    "mom_1m_pct": 8.2,
+    "mom_3m_pct": 62.4,
+    "mom_6m_pct": 136.1,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -2025,16 +2025,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 16.57,
-    "sma50": 13.85,
+    "price": 16.71,
+    "sma50": 13.98,
     "sma50_rising": true,
     "vs_sma50_pct": 19.6,
-    "vs_sma200_pct": 51.8,
-    "rsi": 59.1,
+    "vs_sma200_pct": 52.6,
+    "rsi": 60.1,
     "rsi70_streak": 0,
-    "mom_1m_pct": -4.2,
-    "mom_3m_pct": 48.6,
-    "mom_6m_pct": 76.1,
+    "mom_1m_pct": -7.0,
+    "mom_3m_pct": 53.3,
+    "mom_6m_pct": 79.3,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -2126,20 +2126,20 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 3.95,
-    "sma50": 5.06,
+    "price": 3.97,
+    "sma50": 4.99,
     "sma50_rising": false,
-    "vs_sma50_pct": -21.9,
-    "vs_sma200_pct": -50.6,
-    "rsi": 33.5,
+    "vs_sma50_pct": -20.5,
+    "vs_sma200_pct": -50.3,
+    "rsi": 34.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": -4.8,
-    "mom_3m_pct": -63.4,
-    "mom_6m_pct": -45.7,
+    "mom_1m_pct": -5.9,
+    "mom_3m_pct": -61.9,
+    "mom_6m_pct": -46.5,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
+    "ttm_squeeze_on": true
    },
    "gates": [
     {
@@ -2155,7 +2155,7 @@
     {
      "gate": "tradability",
      "status": "block",
-     "detail": "price $3.95 < $5 \u2014 outside the tradable short book"
+     "detail": "price $3.97 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -2165,7 +2165,9 @@
    ],
    "status": "blocked",
    "squeeze_score": 0,
-   "squeeze_detail": []
+   "squeeze_detail": [
+    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
+   ]
   },
   {
    "symbol": "ARX",
@@ -2208,15 +2210,15 @@
    "on_threshold_list": false,
    "tech": {
     "price": 20.06,
-    "sma50": 19.84,
+    "sma50": 19.85,
     "sma50_rising": true,
     "vs_sma50_pct": 1.1,
-    "vs_sma200_pct": 25.8,
+    "vs_sma200_pct": 25.4,
     "rsi": 73.7,
-    "rsi70_streak": 2,
+    "rsi70_streak": 3,
     "mom_1m_pct": 0.9,
     "mom_3m_pct": 1.1,
-    "mom_6m_pct": 42.9,
+    "mom_6m_pct": 42.1,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -2350,18 +2352,6 @@
    "est_value": 80500
   },
   {
-   "symbol": "ACN",
-   "count": 6,
-   "members": 2,
-   "est_value": 97000
-  },
-  {
-   "symbol": "MSFT",
-   "count": 4,
-   "members": 3,
-   "est_value": 448000
-  },
-  {
    "symbol": "TJX",
    "count": 4,
    "members": 3,
@@ -2372,6 +2362,18 @@
    "count": 4,
    "members": 3,
    "est_value": 56500
+  },
+  {
+   "symbol": "VRTX",
+   "count": 4,
+   "members": 2,
+   "est_value": 56500
+  },
+  {
+   "symbol": "MSFT",
+   "count": 3,
+   "members": 3,
+   "est_value": 415500
   },
   {
    "symbol": "PEP",

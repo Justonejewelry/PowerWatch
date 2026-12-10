@@ -1,44 +1,50 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 84,
-  "ptrs_unreadable": 18,
-  "ptrs_no_stock": 48,
-  "trades_found": 790,
+  "ptrs_with_trades": 79,
+  "ptrs_unreadable": 25,
+  "ptrs_no_stock": 46,
+  "trades_found": 769,
   "window_days": 120
  },
  "top_buys": [
   {
    "symbol": "MSFT",
-   "count": 5,
-   "members": 4,
-   "est_value": 64500
-  },
-  {
-   "symbol": "PG",
-   "count": 6,
-   "members": 3,
-   "est_value": 48000
-  },
-  {
-   "symbol": "NVDA",
-   "count": 6,
-   "members": 3,
-   "est_value": 48000
+   "count": 7,
+   "members": 6,
+   "est_value": 80500
   },
   {
    "symbol": "AVGO",
-   "count": 5,
+   "count": 6,
+   "members": 4,
+   "est_value": 415000
+  },
+  {
+   "symbol": "NVDA",
+   "count": 9,
    "members": 3,
-   "est_value": 407000
+   "est_value": 72000
   },
   {
    "symbol": "MCD",
    "count": 5,
    "members": 3,
    "est_value": 107000
+  },
+  {
+   "symbol": "AAPL",
+   "count": 5,
+   "members": 3,
+   "est_value": 40000
+  },
+  {
+   "symbol": "PG",
+   "count": 5,
+   "members": 3,
+   "est_value": 40000
   },
   {
    "symbol": "HD",
@@ -59,28 +65,22 @@
    "est_value": 97000
   },
   {
+   "symbol": "META",
+   "count": 5,
+   "members": 2,
+   "est_value": 40000
+  },
+  {
    "symbol": "PEP",
    "count": 4,
    "members": 2,
    "est_value": 56500
   },
   {
-   "symbol": "AAPL",
-   "count": 4,
-   "members": 2,
-   "est_value": 32000
-  },
-  {
    "symbol": "NOW",
    "count": 3,
    "members": 2,
    "est_value": 391000
-  },
-  {
-   "symbol": "NVO",
-   "count": 3,
-   "members": 2,
-   "est_value": 115500
   }
  ],
  "top_sells": [
@@ -103,12 +103,6 @@
    "est_value": 80500
   },
   {
-   "symbol": "MSFT",
-   "count": 4,
-   "members": 3,
-   "est_value": 448000
-  },
-  {
    "symbol": "TJX",
    "count": 4,
    "members": 3,
@@ -121,19 +115,58 @@
    "est_value": 56500
   },
   {
+   "symbol": "MSFT",
+   "count": 3,
+   "members": 3,
+   "est_value": 415500
+  },
+  {
    "symbol": "PEP",
    "count": 3,
    "members": 3,
    "est_value": 48500
   },
   {
-   "symbol": "ACN",
-   "count": 6,
+   "symbol": "VRTX",
+   "count": 4,
    "members": 2,
-   "est_value": 97000
+   "est_value": 56500
   }
  ],
  "recent_trades": [
+  {
+   "member": "Maria Elvira Salazar",
+   "state_dst": "FL27",
+   "symbol": "BEP",
+   "type": "Purchase",
+   "date": "2026-11-30",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037940"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "state_dst": "FL27",
+   "symbol": "META",
+   "type": "Purchase",
+   "date": "2026-11-30",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037940"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "state_dst": "FL27",
+   "symbol": "NVDA",
+   "type": "Purchase",
+   "date": "2026-11-30",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037940"
+  },
   {
    "member": "David J. Taylor",
    "state_dst": "OH02",
@@ -177,6 +210,28 @@
    "amount_range": "$15,001 - $50,000",
    "est_value": 32500,
    "doc_id": "20035601"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "state_dst": "VA05",
+   "symbol": "AMZN",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037974"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "state_dst": "VA05",
+   "symbol": "MSFT",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037974"
   },
   {
    "member": "Mike Kelly",
@@ -245,6 +300,28 @@
    "doc_id": "20036891"
   },
   {
+   "member": "John J Mr McGuire",
+   "state_dst": "VA05",
+   "symbol": "AVGO",
+   "type": "Purchase",
+   "date": "2026-11-12",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037974"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "state_dst": "VA05",
+   "symbol": "MU",
+   "type": "Purchase",
+   "date": "2026-11-12",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037974"
+  },
+  {
    "member": "Mike Kelly",
    "state_dst": "PA16",
    "symbol": "MCD",
@@ -254,6 +331,39 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20037961"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "state_dst": "FL27",
+   "symbol": "MRVL",
+   "type": "Purchase",
+   "date": "2026-11-11",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037940"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "state_dst": "FL27",
+   "symbol": "NVDA",
+   "type": "Purchase",
+   "date": "2026-11-10",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037940"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "state_dst": "FL27",
+   "symbol": "NVDA",
+   "type": "Purchase",
+   "date": "2026-11-10",
+   "filed": "2026-12-08",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037940"
   },
   {
    "member": "Kevin Hern",
@@ -677,116 +787,6 @@
    "member": "William R. Keating",
    "state_dst": "MA09",
    "symbol": "LIN",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "LOW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "LOW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MA",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MCK",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MRK",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MRK",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MSFT",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MCO",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "MCO",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "NOC",
    "type": "Sale",
    "date": "2026-11-06",
    "filed": "2026-12-01",
