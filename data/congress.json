@@ -1,26 +1,20 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 77,
+  "ptrs_with_trades": 78,
   "ptrs_unreadable": 25,
-  "ptrs_no_stock": 48,
-  "trades_found": 760,
+  "ptrs_no_stock": 47,
+  "trades_found": 802,
   "window_days": 120
  },
  "top_buys": [
   {
    "symbol": "MSFT",
-   "count": 7,
+   "count": 8,
    "members": 6,
-   "est_value": 80500
-  },
-  {
-   "symbol": "NVDA",
-   "count": 9,
-   "members": 3,
-   "est_value": 72000
+   "est_value": 873000
   },
   {
    "symbol": "AVGO",
@@ -51,6 +45,12 @@
    "count": 4,
    "members": 3,
    "est_value": 32000
+  },
+  {
+   "symbol": "NVDA",
+   "count": 8,
+   "members": 2,
+   "est_value": 64000
   },
   {
    "symbol": "PLD",
@@ -91,16 +91,22 @@
    "est_value": 123000
   },
   {
-   "symbol": "PG",
-   "count": 7,
-   "members": 5,
-   "est_value": 147500
-  },
-  {
    "symbol": "HD",
    "count": 7,
    "members": 4,
    "est_value": 80500
+  },
+  {
+   "symbol": "MSFT",
+   "count": 6,
+   "members": 4,
+   "est_value": 998000
+  },
+  {
+   "symbol": "PG",
+   "count": 6,
+   "members": 4,
+   "est_value": 72500
   },
   {
    "symbol": "TJX",
@@ -109,16 +115,10 @@
    "est_value": 81000
   },
   {
-   "symbol": "LOW",
+   "symbol": "IBM",
    "count": 4,
    "members": 3,
-   "est_value": 56500
-  },
-  {
-   "symbol": "MSFT",
-   "count": 3,
-   "members": 3,
-   "est_value": 415500
+   "est_value": 32000
   },
   {
    "symbol": "PEP",
@@ -177,6 +177,94 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20038015"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "AZTA",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "BNS",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "BOOT",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "COMP",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "CYTK",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "SHAK",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "DSGX",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "UFPI",
+   "type": "Purchase",
+   "date": "2026-12-01",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
   },
   {
    "member": "Jonathan Jackson",
@@ -245,6 +333,17 @@
    "doc_id": "20037940"
   },
   {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "FINMF",
+   "type": "Sale",
+   "date": "2026-11-27",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
    "member": "David J. Taylor",
    "state_dst": "OH02",
    "symbol": "HD",
@@ -278,6 +377,50 @@
    "doc_id": "20037919"
   },
   {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "NVS",
+   "type": "Purchase",
+   "date": "2026-11-23",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "PBT",
+   "type": "Purchase",
+   "date": "2026-11-23",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "UTZ",
+   "type": "Sale",
+   "date": "2026-11-23",
+   "filed": "2026-12-15",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Josh Gottheimer",
+   "state_dst": "NJ05",
+   "symbol": "UTZ",
+   "type": "Sale",
+   "date": "2026-11-23",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037978"
+  },
+  {
    "member": "Debbie Dingell",
    "state_dst": "MI06",
    "symbol": "KO",
@@ -287,6 +430,336 @@
    "amount_range": "$15,001 - $50,000",
    "est_value": 32500,
    "doc_id": "20035601"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "ACN",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "AMD",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "APP",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "BE",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "COHR",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "COIN",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "CMCSA",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "CRWD",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "DELL",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "EIX",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "FDS",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "FIS",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "FOXA",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "GIS",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "PODD",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "IBM",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "IP",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "KLAC",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "LITE",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "MRVL",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "MRNA",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "MOS",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "NWS",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "OKTA",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "HOOD",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "SKYD",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "TTWO",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "TSLA",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "WDC",
+   "type": "Purchase",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "state_dst": "CA31",
+   "symbol": "WDAY",
+   "type": "Sale",
+   "date": "2026-11-20",
+   "filed": "2026-12-15",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038026"
   },
   {
    "member": "John J Mr McGuire",
@@ -320,479 +793,6 @@
    "amount_range": "$15,001 - $50,000",
    "est_value": 32500,
    "doc_id": "20037936"
-  },
-  {
-   "member": "Mike Kelly",
-   "state_dst": "PA16",
-   "symbol": "MCD",
-   "type": "Purchase",
-   "date": "2026-11-18",
-   "filed": "2026-12-04",
-   "amount_range": "$50,001 - $100,000",
-   "est_value": 75000,
-   "doc_id": "20037961"
-  },
-  {
-   "member": "Jonathan Jackson",
-   "state_dst": "IL01",
-   "symbol": "DDOG",
-   "type": "Sale",
-   "date": "2026-11-17",
-   "filed": "2026-12-14",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20037936"
-  },
-  {
-   "member": "Jonathan Jackson",
-   "state_dst": "IL01",
-   "symbol": "GH",
-   "type": "Sale",
-   "date": "2026-11-17",
-   "filed": "2026-12-14",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20037936"
-  },
-  {
-   "member": "Jonathan Jackson",
-   "state_dst": "IL01",
-   "symbol": "PANW",
-   "type": "Purchase",
-   "date": "2026-11-17",
-   "filed": "2026-12-14",
-   "amount_range": "$50,001 - $100,000",
-   "est_value": 75000,
-   "doc_id": "20037936"
-  },
-  {
-   "member": "Harriet Hageman",
-   "state_dst": "WY00",
-   "symbol": "LLY",
-   "type": "Purchase",
-   "date": "2026-11-17",
-   "filed": "2026-12-03",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037952"
-  },
-  {
-   "member": "Harriet Hageman",
-   "state_dst": "WY00",
-   "symbol": "MRVL",
-   "type": "Sale",
-   "date": "2026-11-17",
-   "filed": "2026-12-03",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037952"
-  },
-  {
-   "member": "Daniel Goldman",
-   "state_dst": "NY10",
-   "symbol": "TBLA",
-   "type": "Sale",
-   "date": "2026-11-16",
-   "filed": "2026-12-07",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037942"
-  },
-  {
-   "member": "Lloyd Doggett",
-   "state_dst": "TX37",
-   "symbol": "PG",
-   "type": "Purchase",
-   "date": "2026-11-16",
-   "filed": "2026-12-04",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037960"
-  },
-  {
-   "member": "Ed Case",
-   "state_dst": "HI01",
-   "symbol": "AAPL",
-   "type": "Purchase",
-   "date": "2026-11-16",
-   "filed": "2026-11-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20036891"
-  },
-  {
-   "member": "John J Mr McGuire",
-   "state_dst": "VA05",
-   "symbol": "AVGO",
-   "type": "Purchase",
-   "date": "2026-11-12",
-   "filed": "2026-12-08",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037974"
-  },
-  {
-   "member": "John J Mr McGuire",
-   "state_dst": "VA05",
-   "symbol": "MU",
-   "type": "Purchase",
-   "date": "2026-11-12",
-   "filed": "2026-12-08",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037974"
-  },
-  {
-   "member": "Mike Kelly",
-   "state_dst": "PA16",
-   "symbol": "MCD",
-   "type": "Sale",
-   "date": "2026-11-12",
-   "filed": "2026-12-04",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037961"
-  },
-  {
-   "member": "Maria Elvira Salazar",
-   "state_dst": "FL27",
-   "symbol": "MRVL",
-   "type": "Purchase",
-   "date": "2026-11-11",
-   "filed": "2026-12-08",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037940"
-  },
-  {
-   "member": "Maria Elvira Salazar",
-   "state_dst": "FL27",
-   "symbol": "NVDA",
-   "type": "Purchase",
-   "date": "2026-11-10",
-   "filed": "2026-12-08",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037940"
-  },
-  {
-   "member": "Maria Elvira Salazar",
-   "state_dst": "FL27",
-   "symbol": "NVDA",
-   "type": "Purchase",
-   "date": "2026-11-10",
-   "filed": "2026-12-08",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037940"
-  },
-  {
-   "member": "Kevin Hern",
-   "state_dst": "OK01",
-   "symbol": "ACLLY",
-   "type": "Sale",
-   "date": "2026-11-10",
-   "filed": "2026-11-24",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20036875"
-  },
-  {
-   "member": "Harriet Hageman",
-   "state_dst": "WY00",
-   "symbol": "CVS",
-   "type": "Sale",
-   "date": "2026-11-09",
-   "filed": "2026-12-03",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037952"
-  },
-  {
-   "member": "Harriet Hageman",
-   "state_dst": "WY00",
-   "symbol": "CVS",
-   "type": "Sale",
-   "date": "2026-11-09",
-   "filed": "2026-12-03",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20037952"
-  },
-  {
-   "member": "Harriet Hageman",
-   "state_dst": "WY00",
-   "symbol": "PEP",
-   "type": "Purchase",
-   "date": "2026-11-09",
-   "filed": "2026-12-03",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20037952"
-  },
-  {
-   "member": "Harriet Hageman",
-   "state_dst": "WY00",
-   "symbol": "PEP",
-   "type": "Purchase",
-   "date": "2026-11-09",
-   "filed": "2026-12-03",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037952"
-  },
-  {
-   "member": "James French Hill",
-   "state_dst": "AR02",
-   "symbol": "JBGS",
-   "type": "Sale",
-   "date": "2026-11-09",
-   "filed": "2026-11-13",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035807"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "ACN",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "ACN",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "ACN",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "GOOGL",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "GOOGL",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "AMZN",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "AMH",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "ARMK",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "ARMK",
-   "type": "Purchase",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$50,001 - $100,000",
-   "est_value": 75000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "AZO",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "AZO",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "BJ",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "BJ",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "CACI",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "CDW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "CDW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "CDW",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "CSGP",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "CSGP",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "FISV",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "FISV",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20035340"
-  },
-  {
-   "member": "William R. Keating",
-   "state_dst": "MA09",
-   "symbol": "FISV",
-   "type": "Sale",
-   "date": "2026-11-06",
-   "filed": "2026-12-01",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035340"
   }
  ]
 }
