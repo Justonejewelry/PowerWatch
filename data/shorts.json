@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "version": 2,
  "legs": {
   "insider_sells": {
    "status": "live",
    "filing_days": [
-    "2026-12-15"
+    "2026-12-16"
    ],
-   "filings_scanned": 1282,
-   "sell_txns_in_window": 12392,
-   "clusters_found": 629,
+   "filings_scanned": 1402,
+   "sell_txns_in_window": 13273,
+   "clusters_found": 639,
    "note": "SEC Form 4 code-S sales, 10b5-1 excluded, rolling 30-day cluster window. Confirmation only \u2014 never a standalone trigger (report \u00a71)."
   },
   "finra_short_interest": {
@@ -21,13 +21,13 @@
   },
   "borrow_ibkr": {
    "status": "unavailable",
-   "note": "IBKR FTP fetch failed (TimeoutError). Port 21 is blocked from this network; the leg runs from GitHub Actions. IBKR's file is a snapshot of IBKR's own inventory, updated ~15 min, no history \u2014 PowerWatch archives daily snapshots itself.",
+   "note": "IBKR FTP fetch failed (OSError). Port 21 is blocked from this network; the leg runs from GitHub Actions. IBKR's file is a snapshot of IBKR's own inventory, updated ~15 min, no history \u2014 PowerWatch archives daily snapshots itself.",
    "snapshot_date": null
   },
   "threshold_list": {
    "status": "live",
-   "date": "2026-12-15",
-   "count": 93,
+   "date": "2026-12-16",
+   "count": 89,
    "note": "Reg SHO threshold list: >=10k shares failed AND >=0.5% of shares outstanding for 5 consecutive settlement days. Risk flag only \u2014 persistent fails historically precede POSITIVE returns (report \u00a72)."
   },
   "prices": {
@@ -54,8 +54,8 @@
     "cluster": {
      "symbol": "ALRM",
      "issuer": "Alarm.com Holdings, Inc.",
-     "n_insiders": 3,
-     "total_value": 10176048,
+     "n_insiders": 4,
+     "total_value": 10379538,
      "max_pct_holdings_sold": 51.0,
      "any_ceo_cfo": true,
      "sellers": [
@@ -73,10 +73,15 @@
        "owner": "Ramos Daniel",
        "role": "See Remarks",
        "value": 1382200
+      },
+      {
+       "owner": "Evans Stephen C.",
+       "role": "Director",
+       "value": 203490
       }
      ],
      "first_date": "2026-11-24",
-     "last_date": "2026-12-01"
+     "last_date": "2026-12-14"
     }
    },
    "si": null,
@@ -561,6 +566,97 @@
      "gate": "tradability",
      "status": "block",
      "detail": "price $2.67 < $5 \u2014 outside the tradable short book"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "blocked",
+   "squeeze_score": 0,
+   "squeeze_detail": []
+  },
+  {
+   "symbol": "AXGN",
+   "issuer": "Axogen, Inc.",
+   "score": 6,
+   "insider": {
+    "score": 6,
+    "detail": {
+     "cluster_ge3": true,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": true,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "AXGN",
+     "issuer": "Axogen, Inc.",
+     "n_insiders": 3,
+     "total_value": 4693210,
+     "max_pct_holdings_sold": 58.2,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "DeVinney Erick Wayne",
+       "role": "Chief Scientific Officer",
+       "value": 2476404
+      },
+      {
+       "owner": "THOMAS PAUL",
+       "role": "Director",
+       "value": 1165622
+      },
+      {
+       "owner": "Quackenbush Doris",
+       "role": "Chief Revenue Officer",
+       "value": 1051184
+      }
+     ],
+     "first_date": "2026-12-14",
+     "last_date": "2026-12-15"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 65.66,
+    "sma50": 50.99,
+    "sma50_rising": true,
+    "vs_sma50_pct": 28.8,
+    "vs_sma200_pct": 50.9,
+    "rsi": 69.8,
+    "rsi70_streak": 0,
+    "mom_1m_pct": 18.6,
+    "mom_3m_pct": 45.0,
+    "mom_6m_pct": 47.3,
+    "extended_context": true,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
     },
     {
      "gate": "catalyst",
@@ -1630,18 +1726,18 @@
      "symbol": "AII",
      "issuer": "American Integrity Insurance Group, Inc.",
      "n_insiders": 1,
-     "total_value": 1854380,
-     "max_pct_holdings_sold": 30.3,
+     "total_value": 3103916,
+     "max_pct_holdings_sold": 46.4,
      "any_ceo_cfo": false,
      "sellers": [
       {
        "owner": "Smathers Steven E",
        "role": "Director",
-       "value": 1854380
+       "value": 3103916
       }
      ],
      "first_date": "2026-12-10",
-     "last_date": "2026-12-11"
+     "last_date": "2026-12-15"
     }
    },
    "si": null,
@@ -2077,87 +2173,6 @@
     "extended_context": false,
     "breakdown": true,
     "breakdown_volume_surge": true,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "watch",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
-   "symbol": "ARCO",
-   "issuer": "Arcos Dorados Holdings Inc.",
-   "score": 4,
-   "insider": {
-    "score": 2,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": false,
-     "selling_into_strength": false,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "ARCO",
-     "issuer": "Arcos Dorados Holdings Inc.",
-     "n_insiders": 1,
-     "total_value": 66320,
-     "max_pct_holdings_sold": 100.0,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Velez Cadavid Jose Alberto",
-       "role": "Director",
-       "value": 66320
-      }
-     ],
-     "first_date": "2026-11-30",
-     "last_date": "2026-11-30"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 6.24,
-    "sma50": 7.14,
-    "sma50_rising": false,
-    "vs_sma50_pct": -12.6,
-    "vs_sma200_pct": -21.8,
-    "rsi": 34.4,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -10.1,
-    "mom_3m_pct": -18.3,
-    "mom_6m_pct": -27.1,
-    "extended_context": false,
-    "breakdown": true,
-    "breakdown_volume_surge": false,
     "ttm_squeeze_on": false
    },
    "gates": [
