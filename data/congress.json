@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 80,
+  "ptrs_with_trades": 79,
   "ptrs_unreadable": 24,
-  "ptrs_no_stock": 46,
-  "trades_found": 806,
+  "ptrs_no_stock": 47,
+  "trades_found": 807,
   "window_days": 120
  },
  "top_buys": [
@@ -342,6 +342,17 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20038026"
+  },
+  {
+   "member": "Thomas H. Kean",
+   "state_dst": "NJ07",
+   "symbol": "AKAM",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-17",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038047"
   },
   {
    "member": "David J. Taylor",
@@ -777,17 +788,6 @@
    "state_dst": "CA31",
    "symbol": "WDC",
    "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "WDAY",
-   "type": "Sale",
    "date": "2026-11-20",
    "filed": "2026-12-15",
    "amount_range": "$1,001 - $15,000",
