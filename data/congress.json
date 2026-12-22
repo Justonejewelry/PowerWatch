@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 79,
-  "ptrs_unreadable": 24,
-  "ptrs_no_stock": 47,
-  "trades_found": 807,
+  "ptrs_with_trades": 77,
+  "ptrs_unreadable": 28,
+  "ptrs_no_stock": 45,
+  "trades_found": 768,
   "window_days": 120
  },
  "top_buys": [
@@ -18,15 +18,27 @@
   },
   {
    "symbol": "AVGO",
-   "count": 5,
+   "count": 4,
+   "members": 4,
+   "est_value": 399000
+  },
+  {
+   "symbol": "NVDA",
+   "count": 9,
    "members": 3,
-   "est_value": 407000
+   "est_value": 72000
   },
   {
    "symbol": "MCD",
    "count": 5,
    "members": 3,
    "est_value": 107000
+  },
+  {
+   "symbol": "ETN",
+   "count": 4,
+   "members": 3,
+   "est_value": 56500
   },
   {
    "symbol": "HD",
@@ -45,12 +57,6 @@
    "count": 4,
    "members": 3,
    "est_value": 32000
-  },
-  {
-   "symbol": "NVDA",
-   "count": 8,
-   "members": 2,
-   "est_value": 64000
   },
   {
    "symbol": "PLD",
@@ -75,12 +81,6 @@
    "count": 4,
    "members": 2,
    "est_value": 32000
-  },
-  {
-   "symbol": "NOW",
-   "count": 3,
-   "members": 2,
-   "est_value": 391000
   }
  ],
  "top_sells": [
@@ -97,16 +97,16 @@
    "est_value": 80500
   },
   {
-   "symbol": "MSFT",
-   "count": 6,
-   "members": 4,
-   "est_value": 998000
-  },
-  {
    "symbol": "PG",
    "count": 6,
    "members": 4,
    "est_value": 72500
+  },
+  {
+   "symbol": "MSFT",
+   "count": 5,
+   "members": 3,
+   "est_value": 990000
   },
   {
    "symbol": "TJX",
@@ -127,13 +127,266 @@
    "est_value": 48500
   },
   {
-   "symbol": "VRTX",
+   "symbol": "V",
    "count": 4,
    "members": 2,
    "est_value": 56500
   }
  ],
  "recent_trades": [
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "AEIS",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "AMD",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "ALB",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "AEE",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "AXP",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "AMAT",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "ADSK",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "BKR",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "BKNG",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "AVGO",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "CAT",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "CEG",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "DHR",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "DECK",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "DELL",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "ETN",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "EVRG",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "GEV",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "NKE",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "NVDA",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "QCOM",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "VRT",
+   "type": "Purchase",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
+  {
+   "member": "Dan Newhouse",
+   "state_dst": "WA04",
+   "symbol": "VMRK",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "filed": "2026-12-18",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038037"
+  },
   {
    "member": "David J. Taylor",
    "state_dst": "OH02",
@@ -534,259 +787,6 @@
    "member": "Gilbert Cisneros",
    "state_dst": "CA31",
    "symbol": "COIN",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "CMCSA",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "CRWD",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "DELL",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "EIX",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "FDS",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "FIS",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "FOXA",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "GIS",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "PODD",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "IBM",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "IP",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "KLAC",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "LITE",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "MRVL",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "MRNA",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "MOS",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "NWS",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "OKTA",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "HOOD",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "SKYD",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "TTWO",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "TSLA",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "WDC",
    "type": "Purchase",
    "date": "2026-11-20",
    "filed": "2026-12-15",
