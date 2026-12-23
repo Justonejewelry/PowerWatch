@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
   "ptrs_with_trades": 77,
   "ptrs_unreadable": 28,
   "ptrs_no_stock": 45,
-  "trades_found": 768,
+  "trades_found": 791,
   "window_days": 120
  },
  "top_buys": [
@@ -18,9 +18,9 @@
   },
   {
    "symbol": "AVGO",
-   "count": 4,
-   "members": 4,
-   "est_value": 399000
+   "count": 5,
+   "members": 5,
+   "est_value": 407000
   },
   {
    "symbol": "NVDA",
@@ -47,6 +47,12 @@
    "est_value": 56500
   },
   {
+   "symbol": "KO",
+   "count": 4,
+   "members": 3,
+   "est_value": 32000
+  },
+  {
    "symbol": "AAPL",
    "count": 4,
    "members": 3,
@@ -71,16 +77,10 @@
    "est_value": 40000
   },
   {
-   "symbol": "PEP",
+   "symbol": "PANW",
    "count": 4,
    "members": 2,
-   "est_value": 56500
-  },
-  {
-   "symbol": "GOOGL",
-   "count": 4,
-   "members": 2,
-   "est_value": 32000
+   "est_value": 123500
   }
  ],
  "top_sells": [
@@ -109,6 +109,12 @@
    "est_value": 990000
   },
   {
+   "symbol": "UNH",
+   "count": 4,
+   "members": 3,
+   "est_value": 81000
+  },
+  {
    "symbol": "TJX",
    "count": 4,
    "members": 3,
@@ -125,12 +131,6 @@
    "count": 3,
    "members": 3,
    "est_value": 48500
-  },
-  {
-   "symbol": "V",
-   "count": 4,
-   "members": 2,
-   "est_value": 56500
   }
  ],
  "recent_trades": [
@@ -586,6 +586,105 @@
    "doc_id": "20037940"
   },
   {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "ANT",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "ANT",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "CASY",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "KO",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "PANW",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "PANW",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "SEIC",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "SPCX",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "TRV",
+   "type": "Purchase",
+   "date": "2026-11-27",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
    "member": "Gilbert Cisneros",
    "state_dst": "CA31",
    "symbol": "FINMF",
@@ -595,6 +694,83 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20038026"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "ANT",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "CASY",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "CTAS",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "SEIC",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "SPCX",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "SPCX",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "state_dst": "FL23",
+   "symbol": "TRV",
+   "type": "Purchase",
+   "date": "2026-11-25",
+   "filed": "2026-12-21",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20037985"
   },
   {
    "member": "Thomas H. Kean",
@@ -617,182 +793,6 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20037919"
-  },
-  {
-   "member": "David J. Taylor",
-   "state_dst": "OH02",
-   "symbol": "LRCX",
-   "type": "Purchase",
-   "date": "2026-11-24",
-   "filed": "2026-11-29",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037919"
-  },
-  {
-   "member": "David J. Taylor",
-   "state_dst": "OH02",
-   "symbol": "PG",
-   "type": "Sale",
-   "date": "2026-11-24",
-   "filed": "2026-11-29",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037919"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "NVS",
-   "type": "Purchase",
-   "date": "2026-11-23",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "PBT",
-   "type": "Purchase",
-   "date": "2026-11-23",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "UTZ",
-   "type": "Sale",
-   "date": "2026-11-23",
-   "filed": "2026-12-15",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Josh Gottheimer",
-   "state_dst": "NJ05",
-   "symbol": "UTZ",
-   "type": "Sale",
-   "date": "2026-11-23",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037978"
-  },
-  {
-   "member": "Debbie Dingell",
-   "state_dst": "MI06",
-   "symbol": "KO",
-   "type": "Sale",
-   "date": "2026-11-23",
-   "filed": "2026-12-02",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20035601"
-  },
-  {
-   "member": "Grace Meng",
-   "state_dst": "NY06",
-   "symbol": "GOOGL",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-16",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20021826"
-  },
-  {
-   "member": "Grace Meng",
-   "state_dst": "NY06",
-   "symbol": "GOOGL",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-16",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20021826"
-  },
-  {
-   "member": "Mark Messmer",
-   "state_dst": "IN08",
-   "symbol": "SVBT",
-   "type": "Sale",
-   "date": "2026-11-20",
-   "filed": "2026-12-16",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037968"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "ACN",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "AMD",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "APP",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "BE",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "COHR",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "COIN",
-   "type": "Purchase",
-   "date": "2026-11-20",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
   }
  ]
 }

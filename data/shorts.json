@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "version": 2,
  "legs": {
   "insider_sells": {
@@ -21,13 +21,13 @@
   },
   "borrow_ibkr": {
    "status": "unavailable",
-   "note": "IBKR FTP fetch failed (OSError). Port 21 is blocked from this network; the leg runs from GitHub Actions. IBKR's file is a snapshot of IBKR's own inventory, updated ~15 min, no history \u2014 PowerWatch archives daily snapshots itself.",
+   "note": "IBKR FTP fetch failed (TimeoutError). Port 21 is blocked from this network; the leg runs from GitHub Actions. IBKR's file is a snapshot of IBKR's own inventory, updated ~15 min, no history \u2014 PowerWatch archives daily snapshots itself.",
    "snapshot_date": null
   },
   "threshold_list": {
    "status": "live",
-   "date": "2026-12-18",
-   "count": 90,
+   "date": "2026-12-21",
+   "count": 87,
    "note": "Reg SHO threshold list: >=10k shares failed AND >=0.5% of shares outstanding for 5 consecutive settlement days. Risk flag only \u2014 persistent fails historically precede POSITIVE returns (report \u00a72)."
   },
   "prices": {
@@ -2320,6 +2320,12 @@
    "est_value": 990000
   },
   {
+   "symbol": "UNH",
+   "count": 4,
+   "members": 3,
+   "est_value": 81000
+  },
+  {
    "symbol": "TJX",
    "count": 4,
    "members": 3,
@@ -2330,12 +2336,6 @@
    "count": 4,
    "members": 3,
    "est_value": 32000
-  },
-  {
-   "symbol": "V",
-   "count": 4,
-   "members": 2,
-   "est_value": 56500
   },
   {
    "symbol": "PEP",
