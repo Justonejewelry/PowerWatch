@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 77,
+  "ptrs_with_trades": 78,
   "ptrs_unreadable": 28,
-  "ptrs_no_stock": 45,
-  "trades_found": 791,
+  "ptrs_no_stock": 44,
+  "trades_found": 2845,
   "window_days": 120
  },
  "top_buys": [
   {
    "symbol": "MSFT",
-   "count": 8,
-   "members": 6,
-   "est_value": 873000
+   "count": 10,
+   "members": 7,
+   "est_value": 889000
   },
   {
    "symbol": "AVGO",
@@ -24,9 +24,39 @@
   },
   {
    "symbol": "NVDA",
-   "count": 9,
+   "count": 12,
+   "members": 4,
+   "est_value": 96000
+  },
+  {
+   "symbol": "PG",
+   "count": 5,
+   "members": 4,
+   "est_value": 40000
+  },
+  {
+   "symbol": "META",
+   "count": 11,
    "members": 3,
-   "est_value": 72000
+   "est_value": 88000
+  },
+  {
+   "symbol": "PLD",
+   "count": 7,
+   "members": 3,
+   "est_value": 105000
+  },
+  {
+   "symbol": "AMD",
+   "count": 6,
+   "members": 3,
+   "est_value": 48000
+  },
+  {
+   "symbol": "PANW",
+   "count": 5,
+   "members": 3,
+   "est_value": 131500
   },
   {
    "symbol": "MCD",
@@ -35,60 +65,30 @@
    "est_value": 107000
   },
   {
-   "symbol": "ETN",
-   "count": 4,
+   "symbol": "ANT",
+   "count": 5,
    "members": 3,
-   "est_value": 56500
+   "est_value": 40000
+  },
+  {
+   "symbol": "JPM",
+   "count": 5,
+   "members": 3,
+   "est_value": 40000
   },
   {
    "symbol": "HD",
    "count": 4,
    "members": 3,
    "est_value": 56500
-  },
-  {
-   "symbol": "KO",
-   "count": 4,
-   "members": 3,
-   "est_value": 32000
-  },
-  {
-   "symbol": "AAPL",
-   "count": 4,
-   "members": 3,
-   "est_value": 32000
-  },
-  {
-   "symbol": "PG",
-   "count": 4,
-   "members": 3,
-   "est_value": 32000
-  },
-  {
-   "symbol": "PLD",
-   "count": 6,
-   "members": 2,
-   "est_value": 97000
-  },
-  {
-   "symbol": "META",
-   "count": 5,
-   "members": 2,
-   "est_value": 40000
-  },
-  {
-   "symbol": "PANW",
-   "count": 4,
-   "members": 2,
-   "est_value": 123500
   }
  ],
  "top_sells": [
   {
    "symbol": "WBD",
-   "count": 7,
-   "members": 6,
-   "est_value": 123000
+   "count": 10,
+   "members": 7,
+   "est_value": 147000
   },
   {
    "symbol": "HD",
@@ -109,31 +109,207 @@
    "est_value": 990000
   },
   {
-   "symbol": "UNH",
-   "count": 4,
-   "members": 3,
-   "est_value": 81000
-  },
-  {
    "symbol": "TJX",
+   "count": 5,
+   "members": 3,
+   "est_value": 113500
+  },
+  {
+   "symbol": "V",
+   "count": 5,
+   "members": 3,
+   "est_value": 89000
+  },
+  {
+   "symbol": "COST",
+   "count": 4,
+   "members": 3,
+   "est_value": 566000
+  },
+  {
+   "symbol": "LOW",
    "count": 4,
    "members": 3,
    "est_value": 81000
-  },
-  {
-   "symbol": "IBM",
-   "count": 4,
-   "members": 3,
-   "est_value": 32000
-  },
-  {
-   "symbol": "PEP",
-   "count": 3,
-   "members": 3,
-   "est_value": 48500
   }
  ],
  "recent_trades": [
+  {
+   "member": "Lucia Kay Ms McBath",
+   "state_dst": "GA07",
+   "symbol": "SBAC",
+   "type": "Purchase",
+   "date": "2028-02-23",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20035402"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "BOKF",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "CVX",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "KO",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "COST",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "CSX",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "OGE",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "ORLY",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "V",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "WMT",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "WELL",
+   "type": "Sale",
+   "date": "2026-12-17",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "ETN",
+   "type": "Sale",
+   "date": "2026-12-15",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "LOW",
+   "type": "Sale",
+   "date": "2026-12-15",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "ROK",
+   "type": "Sale",
+   "date": "2026-12-15",
+   "filed": "2026-12-22",
+   "amount_range": "$100,001 - $250,000",
+   "est_value": 175000,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "STX",
+   "type": "Sale",
+   "date": "2026-12-15",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
+  {
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "INTC",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
+  },
   {
    "member": "Dan Newhouse",
    "state_dst": "WA04",
@@ -520,6 +696,17 @@
    "doc_id": "20038026"
   },
   {
+   "member": "Lucia Kay Ms McBath",
+   "state_dst": "GA07",
+   "symbol": "ANT",
+   "type": "Purchase",
+   "date": "2026-11-30",
+   "filed": "2026-12-22",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20035402"
+  },
+  {
    "member": "Jonathan Jackson",
    "state_dst": "IL01",
    "symbol": "C",
@@ -586,213 +773,26 @@
    "doc_id": "20037940"
   },
   {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "ANT",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "ANT",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "CASY",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "KO",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "PANW",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "PANW",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "SEIC",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "SPCX",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "TRV",
-   "type": "Purchase",
-   "date": "2026-11-27",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "state_dst": "CA31",
-   "symbol": "FINMF",
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "CDNS",
    "type": "Sale",
    "date": "2026-11-27",
-   "filed": "2026-12-15",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038026"
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $50,000",
+   "est_value": 32500,
+   "doc_id": "20038076"
   },
   {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "ANT",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "CASY",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "CTAS",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "SEIC",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "SPCX",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "SPCX",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Jared Moskowitz",
-   "state_dst": "FL23",
-   "symbol": "TRV",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-21",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037985"
-  },
-  {
-   "member": "Thomas H. Kean",
-   "state_dst": "NJ07",
-   "symbol": "AKAM",
-   "type": "Purchase",
-   "date": "2026-11-25",
-   "filed": "2026-12-17",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20038047"
-  },
-  {
-   "member": "David J. Taylor",
-   "state_dst": "OH02",
-   "symbol": "HD",
+   "member": "Kevin Hern",
+   "state_dst": "OK01",
+   "symbol": "ROK",
    "type": "Sale",
-   "date": "2026-11-24",
-   "filed": "2026-11-29",
-   "amount_range": "$1,001 - $15,000",
-   "est_value": 8000,
-   "doc_id": "20037919"
+   "date": "2026-11-27",
+   "filed": "2026-12-22",
+   "amount_range": "$15,001 - $200",
+   "est_value": 7600,
+   "doc_id": "20038076"
   }
  ]
 }

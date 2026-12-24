@@ -12,23 +12,19 @@
    "crowd_points": 0,
    "breakdown": true
   },
-  "current_price": 63.96,
-  "current_date": "2026-12-21",
-  "gross_return_pct": 0.22,
+  "current_price": 64.19,
+  "current_date": "2026-12-22",
+  "gross_return_pct": -0.14,
   "fee_drag_pct": 0.0,
-  "net_return_pct": 0.22,
-  "max_adverse_pct": -0.22,
-  "days_held": 2,
+  "net_return_pct": -0.14,
+  "max_adverse_pct": 0.14,
+  "days_held": 3,
   "grade_30d_pct": null,
   "grade_90d_pct": null,
   "status": "open",
   "exit_date": null,
   "exit_reason": null,
   "history": [
-   [
-    "2026-07-02",
-    49.69
-   ],
    [
     "2026-07-06",
     49.87
@@ -504,6 +500,10 @@
    [
     "2026-12-21",
     63.96
+   ],
+   [
+    "2026-12-22",
+    64.19
    ]
   ]
  }
