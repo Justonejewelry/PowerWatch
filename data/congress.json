@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
-  "ptrs_with_trades": 78,
-  "ptrs_unreadable": 28,
+  "ptrs_with_trades": 79,
+  "ptrs_unreadable": 27,
   "ptrs_no_stock": 44,
-  "trades_found": 2845,
+  "trades_found": 2846,
   "window_days": 120
  },
  "top_buys": [
@@ -41,12 +41,6 @@
    "est_value": 88000
   },
   {
-   "symbol": "PLD",
-   "count": 7,
-   "members": 3,
-   "est_value": 105000
-  },
-  {
    "symbol": "AMD",
    "count": 6,
    "members": 3,
@@ -59,19 +53,13 @@
    "est_value": 131500
   },
   {
-   "symbol": "MCD",
+   "symbol": "PLD",
    "count": 5,
    "members": 3,
-   "est_value": 107000
+   "est_value": 64500
   },
   {
    "symbol": "ANT",
-   "count": 5,
-   "members": 3,
-   "est_value": 40000
-  },
-  {
-   "symbol": "JPM",
    "count": 5,
    "members": 3,
    "est_value": 40000
@@ -81,6 +69,18 @@
    "count": 4,
    "members": 3,
    "est_value": 56500
+  },
+  {
+   "symbol": "OKTA",
+   "count": 4,
+   "members": 3,
+   "est_value": 32000
+  },
+  {
+   "symbol": "KO",
+   "count": 4,
+   "members": 3,
+   "est_value": 32000
   }
  ],
  "top_sells": [
@@ -298,6 +298,17 @@
    "amount_range": "$15,001 - $50,000",
    "est_value": 32500,
    "doc_id": "20038076"
+  },
+  {
+   "member": "Dwight Evans",
+   "state_dst": "PA03",
+   "symbol": "NVDA",
+   "type": "Sale",
+   "date": "2026-12-11",
+   "filed": "2026-12-23",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038106"
   },
   {
    "member": "Kevin Hern",
@@ -781,17 +792,6 @@
    "filed": "2026-12-22",
    "amount_range": "$15,001 - $50,000",
    "est_value": 32500,
-   "doc_id": "20038076"
-  },
-  {
-   "member": "Kevin Hern",
-   "state_dst": "OK01",
-   "symbol": "ROK",
-   "type": "Sale",
-   "date": "2026-11-27",
-   "filed": "2026-12-22",
-   "amount_range": "$15,001 - $200",
-   "est_value": 7600,
    "doc_id": "20038076"
   }
  ]

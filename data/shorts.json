@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "version": 2,
  "legs": {
   "insider_sells": {
    "status": "live",
    "filing_days": [
-    "2026-12-22"
+    "2026-12-23"
    ],
-   "filings_scanned": 1075,
-   "sell_txns_in_window": 15427,
-   "clusters_found": 596,
+   "filings_scanned": 802,
+   "sell_txns_in_window": 15886,
+   "clusters_found": 585,
    "note": "SEC Form 4 code-S sales, 10b5-1 excluded, rolling 30-day cluster window. Confirmation only \u2014 never a standalone trigger (report \u00a71)."
   },
   "finra_short_interest": {
@@ -26,8 +26,8 @@
   },
   "threshold_list": {
    "status": "live",
-   "date": "2026-12-22",
-   "count": 84,
+   "date": "2026-12-23",
+   "count": 88,
    "note": "Reg SHO threshold list: >=10k shares failed AND >=0.5% of shares outstanding for 5 consecutive settlement days. Risk flag only \u2014 persistent fails historically precede POSITIVE returns (report \u00a72)."
   },
   "prices": {
@@ -55,7 +55,7 @@
      "symbol": "ALRM",
      "issuer": "Alarm.com Holdings, Inc.",
      "n_insiders": 4,
-     "total_value": 10379538,
+     "total_value": 10110338,
      "max_pct_holdings_sold": 51.0,
      "any_ceo_cfo": true,
      "sellers": [
@@ -72,7 +72,7 @@
       {
        "owner": "Ramos Daniel",
        "role": "See Remarks",
-       "value": 1382200
+       "value": 1113000
       },
       {
        "owner": "Evans Stephen C.",
@@ -80,7 +80,7 @@
        "value": 203490
       }
      ],
-     "first_date": "2026-11-24",
+     "first_date": "2026-11-25",
      "last_date": "2026-12-14"
     }
    },
@@ -92,16 +92,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 64.19,
-    "sma50": 64.88,
+    "price": 64.47,
+    "sma50": 65.19,
     "sma50_rising": true,
     "vs_sma50_pct": -1.1,
-    "vs_sma200_pct": 20.3,
-    "rsi": 43.6,
+    "vs_sma200_pct": 20.4,
+    "rsi": 45.2,
     "rsi70_streak": 0,
-    "mom_1m_pct": -1.2,
-    "mom_3m_pct": 20.3,
-    "mom_6m_pct": 44.3,
+    "mom_1m_pct": -3.5,
+    "mom_3m_pct": 20.8,
+    "mom_6m_pct": 39.1,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -193,16 +193,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 188.43,
-    "sma50": 165.68,
+    "price": 186.39,
+    "sma50": 166.41,
     "sma50_rising": true,
-    "vs_sma50_pct": 13.7,
-    "vs_sma200_pct": 59.8,
-    "rsi": 62.3,
+    "vs_sma50_pct": 12.0,
+    "vs_sma200_pct": 57.4,
+    "rsi": 60.2,
     "rsi70_streak": 0,
-    "mom_1m_pct": 34.2,
-    "mom_3m_pct": 40.3,
-    "mom_6m_pct": 110.9,
+    "mom_1m_pct": 10.9,
+    "mom_3m_pct": 37.3,
+    "mom_6m_pct": 103.7,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -286,16 +286,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 9.6,
-    "sma50": 8.69,
+    "price": 9.66,
+    "sma50": 8.72,
     "sma50_rising": true,
-    "vs_sma50_pct": 10.4,
-    "vs_sma200_pct": 21.5,
-    "rsi": 66.5,
+    "vs_sma50_pct": 10.8,
+    "vs_sma200_pct": 22.0,
+    "rsi": 67.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": 25.7,
-    "mom_3m_pct": 11.4,
-    "mom_6m_pct": 29.7,
+    "mom_1m_pct": 25.5,
+    "mom_3m_pct": 11.2,
+    "mom_6m_pct": 23.7,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -377,16 +377,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 67.05,
-    "sma50": 53.94,
+    "price": 67.41,
+    "sma50": 54.58,
     "sma50_rising": true,
-    "vs_sma50_pct": 24.3,
-    "vs_sma200_pct": 51.0,
-    "rsi": 69.3,
-    "rsi70_streak": 0,
-    "mom_1m_pct": 14.3,
-    "mom_3m_pct": 54.8,
-    "mom_6m_pct": 50.7,
+    "vs_sma50_pct": 23.5,
+    "vs_sma200_pct": 51.2,
+    "rsi": 70.0,
+    "rsi70_streak": 1,
+    "mom_1m_pct": 12.7,
+    "mom_3m_pct": 55.4,
+    "mom_6m_pct": 50.0,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -478,16 +478,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 13.15,
-    "sma50": 9.62,
+    "price": 13.06,
+    "sma50": 9.71,
     "sma50_rising": true,
-    "vs_sma50_pct": 36.8,
-    "vs_sma200_pct": 63.6,
-    "rsi": 73.7,
-    "rsi70_streak": 4,
-    "mom_1m_pct": 57.1,
-    "mom_3m_pct": 50.6,
-    "mom_6m_pct": 27.2,
+    "vs_sma50_pct": 34.5,
+    "vs_sma200_pct": 61.5,
+    "rsi": 72.4,
+    "rsi70_streak": 5,
+    "mom_1m_pct": 55.3,
+    "mom_3m_pct": 59.1,
+    "mom_6m_pct": 14.6,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -518,89 +518,6 @@
    "status": "blocked",
    "squeeze_score": 0,
    "squeeze_detail": []
-  },
-  {
-   "symbol": "AGLT",
-   "issuer": "Agility Robotics, Inc.",
-   "score": 5,
-   "insider": {
-    "score": 4,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "AGLT",
-     "issuer": "Agility Robotics, Inc.",
-     "n_insiders": 1,
-     "total_value": 70518000,
-     "max_pct_holdings_sold": 46.5,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "DCVC V GP, LLC",
-       "role": "10% owner",
-       "value": 70518000
-      }
-     ],
-     "first_date": "2026-11-30",
-     "last_date": "2026-12-17"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 1,
-   "crowd_points_raw": 1,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": true,
-   "tech": {
-    "price": 15.82,
-    "sma50": 9.54,
-    "sma50_rising": true,
-    "vs_sma50_pct": 65.9,
-    "vs_sma200_pct": 37.0,
-    "rsi": 76.8,
-    "rsi70_streak": 4,
-    "mom_1m_pct": 170.4,
-    "mom_3m_pct": 24.4,
-    "mom_6m_pct": 31.9,
-    "extended_context": true,
-    "breakdown": false,
-    "breakdown_volume_surge": true,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "block",
-     "detail": "price above a RISING 50-day average \u2014 never short strength"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "blocked",
-   "squeeze_score": 1,
-   "squeeze_detail": [
-    "on Reg SHO threshold list (settlement stress)"
-   ]
   },
   {
    "symbol": "ALEC",
@@ -652,16 +569,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 3.35,
-    "sma50": 2.56,
+    "price": 3.23,
+    "sma50": 2.62,
     "sma50_rising": true,
-    "vs_sma50_pct": 30.7,
-    "vs_sma200_pct": 54.2,
-    "rsi": 60.7,
+    "vs_sma50_pct": 23.3,
+    "vs_sma200_pct": 48.1,
+    "rsi": 56.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": 43.5,
-    "mom_3m_pct": 65.8,
-    "mom_6m_pct": 87.2,
+    "mom_1m_pct": 19.2,
+    "mom_3m_pct": 65.6,
+    "mom_6m_pct": 73.7,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -681,7 +598,7 @@
     {
      "gate": "tradability",
      "status": "block",
-     "detail": "price $3.35 < $5 \u2014 outside the tradable short book"
+     "detail": "price $3.23 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -743,16 +660,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 12.1,
-    "sma50": 11.92,
-    "sma50_rising": false,
-    "vs_sma50_pct": 1.5,
-    "vs_sma200_pct": 20.0,
-    "rsi": 57.4,
+    "price": 13.03,
+    "sma50": 11.94,
+    "sma50_rising": true,
+    "vs_sma50_pct": 9.1,
+    "vs_sma200_pct": 28.3,
+    "rsi": 65.9,
     "rsi70_streak": 0,
-    "mom_1m_pct": 12.6,
-    "mom_3m_pct": -8.4,
-    "mom_6m_pct": 42.5,
+    "mom_1m_pct": 22.3,
+    "mom_3m_pct": -3.0,
+    "mom_6m_pct": 41.8,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -771,8 +688,8 @@
     },
     {
      "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
     },
     {
      "gate": "catalyst",
@@ -780,7 +697,7 @@
      "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
     }
    ],
-   "status": "watch",
+   "status": "blocked",
    "squeeze_score": 0,
    "squeeze_detail": []
   },
@@ -839,16 +756,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 78.31,
-    "sma50": 77.55,
+    "price": 78.47,
+    "sma50": 77.46,
     "sma50_rising": false,
-    "vs_sma50_pct": 1.0,
-    "vs_sma200_pct": 2.7,
-    "rsi": 52.3,
+    "vs_sma50_pct": 1.3,
+    "vs_sma200_pct": 2.8,
+    "rsi": 52.6,
     "rsi70_streak": 0,
-    "mom_1m_pct": 1.2,
-    "mom_3m_pct": -5.7,
-    "mom_6m_pct": -5.2,
+    "mom_1m_pct": 6.8,
+    "mom_3m_pct": -6.7,
+    "mom_6m_pct": -4.1,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -935,107 +852,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 39.4,
-    "sma50": 41.51,
+    "price": 40.16,
+    "sma50": 41.48,
     "sma50_rising": false,
-    "vs_sma50_pct": -5.1,
-    "vs_sma200_pct": -16.4,
-    "rsi": 46.0,
+    "vs_sma50_pct": -3.2,
+    "vs_sma200_pct": -14.7,
+    "rsi": 49.8,
     "rsi70_streak": 0,
-    "mom_1m_pct": -5.4,
-    "mom_3m_pct": -21.9,
-    "mom_6m_pct": -26.1,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "watch",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
-   "symbol": "AU",
-   "issuer": "AngloGold Ashanti PLC",
-   "score": 5,
-   "insider": {
-    "score": 5,
-    "detail": {
-     "cluster_ge3": true,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": false,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "AU",
-     "issuer": "AngloGold Ashanti PLC",
-     "n_insiders": 3,
-     "total_value": 2904178,
-     "max_pct_holdings_sold": 39.3,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Briggs Terry",
-       "role": "Chief Development Officer",
-       "value": 2026954
-      },
-      {
-       "owner": "Marwick Lizelle",
-       "role": "Chief Legal Officer",
-       "value": 815800
-      },
-      {
-       "owner": "Busia Kojo Osei Frimpong",
-       "role": "Director",
-       "value": 61424
-      }
-     ],
-     "first_date": "2026-11-24",
-     "last_date": "2026-12-03"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 75.63,
-    "sma50": 82.92,
-    "sma50_rising": false,
-    "vs_sma50_pct": -8.8,
-    "vs_sma200_pct": -17.5,
-    "rsi": 43.2,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -2.4,
-    "mom_3m_pct": -23.2,
-    "mom_6m_pct": -4.7,
+    "mom_1m_pct": -4.4,
+    "mom_3m_pct": -19.6,
+    "mom_6m_pct": -27.3,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1117,16 +943,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 2.5,
-    "sma50": 2.76,
+    "price": 2.52,
+    "sma50": 2.73,
     "sma50_rising": false,
-    "vs_sma50_pct": -9.4,
-    "vs_sma200_pct": -26.0,
-    "rsi": 47.8,
+    "vs_sma50_pct": -7.6,
+    "vs_sma200_pct": -25.2,
+    "rsi": 49.0,
     "rsi70_streak": 0,
-    "mom_1m_pct": 9.2,
-    "mom_3m_pct": -26.0,
-    "mom_6m_pct": -25.4,
+    "mom_1m_pct": 10.0,
+    "mom_3m_pct": -26.1,
+    "mom_6m_pct": -27.2,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1146,7 +972,7 @@
     {
      "gate": "tradability",
      "status": "block",
-     "detail": "price $2.5 < $5 \u2014 outside the tradable short book"
+     "detail": "price $2.52 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -1203,16 +1029,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 183.83,
-    "sma50": 177.89,
+    "price": 185.35,
+    "sma50": 178.12,
     "sma50_rising": true,
-    "vs_sma50_pct": 3.3,
-    "vs_sma200_pct": 26.4,
-    "rsi": 55.5,
+    "vs_sma50_pct": 4.1,
+    "vs_sma200_pct": 27.2,
+    "rsi": 57.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": 4.4,
-    "mom_3m_pct": 6.4,
-    "mom_6m_pct": 35.7,
+    "mom_1m_pct": 1.0,
+    "mom_3m_pct": 7.3,
+    "mom_6m_pct": 36.3,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1245,59 +1071,59 @@
    "squeeze_detail": []
   },
   {
-   "symbol": "ACU",
-   "issuer": "ACME UNITED CORP",
+   "symbol": "AGLT",
+   "issuer": "Agility Robotics, Inc.",
    "score": 4,
    "insider": {
-    "score": 4,
+    "score": 3,
     "detail": {
      "cluster_ge3": false,
      "opportunistic": null,
      "big_pct_of_holdings": true,
      "value_ge_250k": true,
-     "selling_into_strength": true,
+     "selling_into_strength": false,
      "ceo_cfo_selling": false
     },
     "cluster": {
-     "symbol": "ACU",
-     "issuer": "ACME UNITED CORP",
+     "symbol": "AGLT",
+     "issuer": "Agility Robotics, Inc.",
      "n_insiders": 1,
-     "total_value": 404196,
-     "max_pct_holdings_sold": 100.0,
+     "total_value": 70518000,
+     "max_pct_holdings_sold": 46.5,
      "any_ceo_cfo": false,
      "sellers": [
       {
-       "owner": "Davidson Rex Lynn",
-       "role": "Director",
-       "value": 404196
+       "owner": "DCVC V GP, LLC",
+       "role": "10% owner",
+       "value": 70518000
       }
      ],
-     "first_date": "2026-12-02",
-     "last_date": "2026-12-02"
+     "first_date": "2026-11-30",
+     "last_date": "2026-12-17"
     }
    },
    "si": null,
    "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
+   "crowd_points": 1,
+   "crowd_points_raw": 1,
    "fund_put": null,
    "congress_sells": null,
-   "on_threshold_list": false,
+   "on_threshold_list": true,
    "tech": {
-    "price": 64.63,
-    "sma50": 66.19,
+    "price": 17.86,
+    "sma50": 9.74,
     "sma50_rising": true,
-    "vs_sma50_pct": -2.4,
-    "vs_sma200_pct": 18.3,
-    "rsi": 44.8,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -2.3,
-    "mom_3m_pct": 2.1,
-    "mom_6m_pct": 35.9,
-    "extended_context": false,
+    "vs_sma50_pct": 83.3,
+    "vs_sma200_pct": 53.9,
+    "rsi": 75.8,
+    "rsi70_streak": 1,
+    "mom_1m_pct": 231.4,
+    "mom_3m_pct": 43.7,
+    "mom_6m_pct": 28.9,
+    "extended_context": true,
     "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": true
+    "breakdown_volume_surge": true,
+    "ttm_squeeze_on": false
    },
    "gates": [
     {
@@ -1312,8 +1138,8 @@
     },
     {
      "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
     },
     {
      "gate": "catalyst",
@@ -1321,11 +1147,97 @@
      "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
     }
    ],
-   "status": "watch",
-   "squeeze_score": 0,
+   "status": "blocked",
+   "squeeze_score": 1,
    "squeeze_detail": [
-    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
+    "on Reg SHO threshold list (settlement stress)"
    ]
+  },
+  {
+   "symbol": "AHR",
+   "issuer": "American Healthcare REIT, Inc.",
+   "score": 4,
+   "insider": {
+    "score": 4,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": true,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "AHR",
+     "issuer": "American Healthcare REIT, Inc.",
+     "n_insiders": 2,
+     "total_value": 5485534,
+     "max_pct_holdings_sold": 41.5,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "Streiff Mathieu B.",
+       "role": "Director",
+       "value": 5355654
+      },
+      {
+       "owner": "Foster Mark E.",
+       "role": "EVP, GC & Secretary",
+       "value": 129880
+      }
+     ],
+     "first_date": "2026-12-21",
+     "last_date": "2026-12-23"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 66.31,
+    "sma50": 58.33,
+    "sma50_rising": true,
+    "vs_sma50_pct": 13.7,
+    "vs_sma200_pct": 24.3,
+    "rsi": 77.2,
+    "rsi70_streak": 3,
+    "mom_1m_pct": 11.0,
+    "mom_3m_pct": 27.5,
+    "mom_6m_pct": 30.0,
+    "extended_context": true,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "blocked",
+   "squeeze_score": 0,
+   "squeeze_detail": []
   },
   {
    "symbol": "AII",
@@ -1367,103 +1279,17 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 29.56,
-    "sma50": 28.79,
+    "price": 29.45,
+    "sma50": 28.86,
     "sma50_rising": true,
-    "vs_sma50_pct": 2.7,
-    "vs_sma200_pct": 30.3,
-    "rsi": 54.4,
+    "vs_sma50_pct": 2.0,
+    "vs_sma200_pct": 29.2,
+    "rsi": 53.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": 3.4,
-    "mom_3m_pct": 18.4,
-    "mom_6m_pct": 63.9,
+    "mom_1m_pct": -1.1,
+    "mom_3m_pct": 16.9,
+    "mom_6m_pct": 57.3,
     "extended_context": true,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "block",
-     "detail": "price above a RISING 50-day average \u2014 never short strength"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "blocked",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
-   "symbol": "ALMR",
-   "issuer": "Alamar Biosciences, Inc.",
-   "score": 4,
-   "insider": {
-    "score": 4,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "ALMR",
-     "issuer": "Alamar Biosciences, Inc.",
-     "n_insiders": 2,
-     "total_value": 50988192,
-     "max_pct_holdings_sold": 43.3,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Qiming Corporate GP VI, Ltd.",
-       "role": "10% owner",
-       "value": 36410264
-      },
-      {
-       "owner": "Naclerio Nicholas",
-       "role": "Director",
-       "value": 14577928
-      }
-     ],
-     "first_date": "2026-11-25",
-     "last_date": "2026-12-01"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 34.98,
-    "sma50": 29.86,
-    "sma50_rising": true,
-    "vs_sma50_pct": 17.2,
-    "vs_sma200_pct": null,
-    "rsi": 61.4,
-    "rsi70_streak": 0,
-    "mom_1m_pct": 32.1,
-    "mom_3m_pct": 8.8,
-    "mom_6m_pct": 46.8,
-    "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
     "ttm_squeeze_on": false
@@ -1544,16 +1370,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 40.61,
-    "sma50": 44.21,
+    "price": 41.39,
+    "sma50": 44.18,
     "sma50_rising": false,
-    "vs_sma50_pct": -8.1,
-    "vs_sma200_pct": -4.5,
-    "rsi": 32.8,
+    "vs_sma50_pct": -6.3,
+    "vs_sma200_pct": -2.6,
+    "rsi": 40.3,
     "rsi70_streak": 0,
-    "mom_1m_pct": -4.1,
-    "mom_3m_pct": -5.1,
-    "mom_6m_pct": -2.6,
+    "mom_1m_pct": -7.4,
+    "mom_3m_pct": -2.6,
+    "mom_6m_pct": -3.8,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1625,16 +1451,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 241.06,
-    "sma50": 238.0,
+    "price": 241.45,
+    "sma50": 237.89,
     "sma50_rising": false,
-    "vs_sma50_pct": 1.3,
-    "vs_sma200_pct": 2.4,
-    "rsi": 55.1,
+    "vs_sma50_pct": 1.5,
+    "vs_sma200_pct": 2.5,
+    "rsi": 55.4,
     "rsi70_streak": 0,
-    "mom_1m_pct": 4.3,
-    "mom_3m_pct": -2.7,
-    "mom_6m_pct": 0.0,
+    "mom_1m_pct": 6.1,
+    "mom_3m_pct": -3.7,
+    "mom_6m_pct": 1.7,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1706,16 +1532,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 22.96,
-    "sma50": 21.18,
+    "price": 22.5,
+    "sma50": 21.32,
     "sma50_rising": true,
-    "vs_sma50_pct": 8.4,
-    "vs_sma200_pct": 34.4,
-    "rsi": 61.6,
+    "vs_sma50_pct": 5.5,
+    "vs_sma200_pct": 30.9,
+    "rsi": 56.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": 8.7,
-    "mom_3m_pct": 18.8,
-    "mom_6m_pct": 32.9,
+    "mom_1m_pct": 3.9,
+    "mom_3m_pct": 13.8,
+    "mom_6m_pct": 30.6,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -1736,87 +1562,6 @@
      "gate": "trend",
      "status": "block",
      "detail": "price above a RISING 50-day average \u2014 never short strength"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "blocked",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
-   "symbol": "AMSS",
-   "issuer": "AMASS BRANDS",
-   "score": 4,
-   "insider": {
-    "score": 2,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": false,
-     "selling_into_strength": false,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "AMSS",
-     "issuer": "AMASS BRANDS",
-     "n_insiders": 1,
-     "total_value": 195296,
-     "max_pct_holdings_sold": 52.8,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Lewis Michael V",
-       "role": "Insider",
-       "value": 195296
-      }
-     ],
-     "first_date": "2026-12-02",
-     "last_date": "2026-12-02"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 0.11,
-    "sma50": 0.23,
-    "sma50_rising": false,
-    "vs_sma50_pct": -53.2,
-    "vs_sma200_pct": null,
-    "rsi": 27.4,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -50.0,
-    "mom_3m_pct": -84.9,
-    "mom_6m_pct": -94.6,
-    "extended_context": false,
-    "breakdown": true,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "tradability",
-     "status": "block",
-     "detail": "price $0.11 < $5 \u2014 outside the tradable short book"
     },
     {
      "gate": "catalyst",
@@ -1895,97 +1640,6 @@
    "squeeze_detail": []
   },
   {
-   "symbol": "ASPI",
-   "issuer": "ASP Isotopes Inc.",
-   "score": 4,
-   "insider": {
-    "score": 4,
-    "detail": {
-     "cluster_ge3": true,
-     "opportunistic": null,
-     "big_pct_of_holdings": false,
-     "value_ge_250k": true,
-     "selling_into_strength": false,
-     "ceo_cfo_selling": true
-    },
-    "cluster": {
-     "symbol": "ASPI",
-     "issuer": "ASP Isotopes Inc.",
-     "n_insiders": 3,
-     "total_value": 302774,
-     "max_pct_holdings_sold": 14.4,
-     "any_ceo_cfo": true,
-     "sellers": [
-      {
-       "owner": "Kiessling Heather",
-       "role": "Chief Financial Officer",
-       "value": 167404
-      },
-      {
-       "owner": "Wider Todd",
-       "role": "Director",
-       "value": 93466
-      },
-      {
-       "owner": "Ainscow Donald George",
-       "role": "EVP, Gen Counsel, Secretary",
-       "value": 41904
-      }
-     ],
-     "first_date": "2026-11-24-05:00",
-     "last_date": "2026-12-01-05:00"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 2.82,
-    "sma50": 2.07,
-    "sma50_rising": true,
-    "vs_sma50_pct": 36.1,
-    "vs_sma200_pct": -31.6,
-    "rsi": 59.3,
-    "rsi70_streak": 0,
-    "mom_1m_pct": 156.4,
-    "mom_3m_pct": -6.3,
-    "mom_6m_pct": -60.1,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "tradability",
-     "status": "block",
-     "detail": "price $2.82 < $5 \u2014 outside the tradable short book"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "blocked",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
    "symbol": "ATAT",
    "issuer": "Atour Lifestyle Holdings Ltd",
    "score": 4,
@@ -2025,16 +1679,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 38.02,
-    "sma50": 36.83,
+    "price": 38.13,
+    "sma50": 37.04,
     "sma50_rising": true,
-    "vs_sma50_pct": 3.2,
-    "vs_sma200_pct": 8.1,
-    "rsi": 46.2,
+    "vs_sma50_pct": 2.9,
+    "vs_sma200_pct": 8.4,
+    "rsi": 47.2,
     "rsi70_streak": 0,
-    "mom_1m_pct": -0.1,
-    "mom_3m_pct": 17.8,
-    "mom_6m_pct": 19.1,
+    "mom_1m_pct": -2.7,
+    "mom_3m_pct": 18.3,
+    "mom_6m_pct": 18.7,
     "extended_context": false,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -2111,16 +1765,16 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 59.92,
-    "sma50": 58.64,
+    "price": 60.19,
+    "sma50": 58.7,
     "sma50_rising": true,
-    "vs_sma50_pct": 2.2,
-    "vs_sma200_pct": 41.0,
-    "rsi": 51.3,
+    "vs_sma50_pct": 2.5,
+    "vs_sma200_pct": 41.1,
+    "rsi": 52.0,
     "rsi70_streak": 0,
-    "mom_1m_pct": 5.6,
-    "mom_3m_pct": -1.4,
-    "mom_6m_pct": 113.0,
+    "mom_1m_pct": 6.1,
+    "mom_3m_pct": 3.1,
+    "mom_6m_pct": 99.4,
     "extended_context": true,
     "breakdown": false,
     "breakdown_volume_surge": false,
@@ -2153,31 +1807,124 @@
    "squeeze_detail": []
   },
   {
-   "symbol": "BANF",
-   "issuer": "BANCFIRST CORP /OK/",
-   "score": 4,
+   "symbol": "ABX",
+   "issuer": "Abacus Global Management, Inc.",
+   "score": 3,
    "insider": {
-    "score": 2,
+    "score": 3,
     "detail": {
-     "cluster_ge3": false,
+     "cluster_ge3": true,
      "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": false,
+     "big_pct_of_holdings": false,
+     "value_ge_250k": true,
      "selling_into_strength": false,
      "ceo_cfo_selling": false
     },
     "cluster": {
-     "symbol": "BANF",
-     "issuer": "BANCFIRST CORP /OK/",
-     "n_insiders": 1,
-     "total_value": 240097,
-     "max_pct_holdings_sold": 28.6,
+     "symbol": "ABX",
+     "issuer": "Abacus Global Management, Inc.",
+     "n_insiders": 3,
+     "total_value": 1043700,
+     "max_pct_holdings_sold": 16.0,
      "any_ceo_cfo": false,
      "sellers": [
       {
-       "owner": "Harlow David R",
-       "role": "Cheif Executive Officer",
-       "value": 240097
+       "owner": "Plesco Elena",
+       "role": "Chief Investment Officer",
+       "value": 966382
+      },
+      {
+       "owner": "Butcher Samantha",
+       "role": "President of Life Solutions",
+       "value": 64428
+      },
+      {
+       "owner": "Solomon Alexei",
+       "role": "CAO and Treasurer",
+       "value": 12890
+      }
+     ],
+     "first_date": "2026-12-14",
+     "last_date": "2026-12-14"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 6.04,
+    "sma50": 7.36,
+    "sma50_rising": false,
+    "vs_sma50_pct": -18.0,
+    "vs_sma200_pct": -31.8,
+    "rsi": 37.2,
+    "rsi70_streak": 0,
+    "mom_1m_pct": -6.2,
+    "mom_3m_pct": -27.1,
+    "mom_6m_pct": -39.1,
+    "extended_context": false,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": true
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "evidence",
+   "squeeze_score": 0,
+   "squeeze_detail": [
+    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
+   ]
+  },
+  {
+   "symbol": "ACIC",
+   "issuer": "AMERICAN COASTAL INSURANCE Corp",
+   "score": 3,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "ACIC",
+     "issuer": "AMERICAN COASTAL INSURANCE Corp",
+     "n_insiders": 1,
+     "total_value": 1619726,
+     "max_pct_holdings_sold": 26.5,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "MARTZ BRAD",
+       "role": "President & CEO",
+       "value": 1619726
       }
      ],
      "first_date": "2026-12-01",
@@ -2192,18 +1939,18 @@
    "congress_sells": null,
    "on_threshold_list": false,
    "tech": {
-    "price": 97.57,
-    "sma50": 112.73,
+    "price": 9.86,
+    "sma50": 10.28,
     "sma50_rising": false,
-    "vs_sma50_pct": -13.4,
-    "vs_sma200_pct": -12.7,
-    "rsi": 14.9,
+    "vs_sma50_pct": -4.1,
+    "vs_sma200_pct": -5.7,
+    "rsi": 48.5,
     "rsi70_streak": 0,
-    "mom_1m_pct": -19.3,
-    "mom_3m_pct": -9.1,
-    "mom_6m_pct": -13.9,
+    "mom_1m_pct": -2.2,
+    "mom_3m_pct": 4.9,
+    "mom_6m_pct": -11.6,
     "extended_context": false,
-    "breakdown": true,
+    "breakdown": false,
     "breakdown_volume_surge": false,
     "ttm_squeeze_on": false
    },
@@ -2229,7 +1976,257 @@
      "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
     }
    ],
-   "status": "watch",
+   "status": "evidence",
+   "squeeze_score": 0,
+   "squeeze_detail": []
+  },
+  {
+   "symbol": "ACU",
+   "issuer": "ACME UNITED CORP",
+   "score": 3,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "ACU",
+     "issuer": "ACME UNITED CORP",
+     "n_insiders": 1,
+     "total_value": 404196,
+     "max_pct_holdings_sold": 100.0,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "Davidson Rex Lynn",
+       "role": "Director",
+       "value": 404196
+      }
+     ],
+     "first_date": "2026-12-02",
+     "last_date": "2026-12-02"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 63.51,
+    "sma50": 66.23,
+    "sma50_rising": true,
+    "vs_sma50_pct": -4.1,
+    "vs_sma200_pct": 16.1,
+    "rsi": 40.3,
+    "rsi70_streak": 0,
+    "mom_1m_pct": -5.3,
+    "mom_3m_pct": 1.2,
+    "mom_6m_pct": 29.8,
+    "extended_context": false,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": true
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "evidence",
+   "squeeze_score": 0,
+   "squeeze_detail": [
+    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
+   ]
+  },
+  {
+   "symbol": "ADBE",
+   "issuer": "ADOBE INC.",
+   "score": 3,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "ADBE",
+     "issuer": "ADOBE INC.",
+     "n_insiders": 1,
+     "total_value": 19845473,
+     "max_pct_holdings_sold": 41.2,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "NARAYEN SHANTANU",
+       "role": "Director",
+       "value": 19845473
+      }
+     ],
+     "first_date": "2026-12-15",
+     "last_date": "2026-12-16"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 209.3,
+    "sma50": 230.8,
+    "sma50_rising": false,
+    "vs_sma50_pct": -9.3,
+    "vs_sma200_pct": -13.0,
+    "rsi": 43.9,
+    "rsi70_streak": 0,
+    "mom_1m_pct": -9.8,
+    "mom_3m_pct": -11.1,
+    "mom_6m_pct": 3.2,
+    "extended_context": false,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "evidence",
+   "squeeze_score": 0,
+   "squeeze_detail": []
+  },
+  {
+   "symbol": "AER",
+   "issuer": "AerCap Holdings N.V.",
+   "score": 3,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "AER",
+     "issuer": "AerCap Holdings N.V.",
+     "n_insiders": 2,
+     "total_value": 7809092,
+     "max_pct_holdings_sold": 56.6,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "Warden Robert G",
+       "role": "Director",
+       "value": 4279124
+      },
+      {
+       "owner": "LAWRENCE JAMES A",
+       "role": "Director",
+       "value": 3529968
+      }
+     ],
+     "first_date": "2026-12-17",
+     "last_date": "2026-12-17"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 176.88,
+    "sma50": 166.48,
+    "sma50_rising": true,
+    "vs_sma50_pct": 6.2,
+    "vs_sma200_pct": 18.3,
+    "rsi": 61.7,
+    "rsi70_streak": 0,
+    "mom_1m_pct": 5.6,
+    "mom_3m_pct": 18.5,
+    "mom_6m_pct": 18.9,
+    "extended_context": false,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "blocked",
    "squeeze_score": 0,
    "squeeze_detail": []
   }
