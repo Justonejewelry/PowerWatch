@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
@@ -53,12 +53,6 @@
    "est_value": 131500
   },
   {
-   "symbol": "PLD",
-   "count": 5,
-   "members": 3,
-   "est_value": 64500
-  },
-  {
    "symbol": "ANT",
    "count": 5,
    "members": 3,
@@ -81,6 +75,12 @@
    "count": 4,
    "members": 3,
    "est_value": 32000
+  },
+  {
+   "symbol": "AAPL",
+   "count": 4,
+   "members": 3,
+   "est_value": 32000
   }
  ],
  "top_sells": [
@@ -91,13 +91,13 @@
    "est_value": 147000
   },
   {
-   "symbol": "HD",
-   "count": 7,
+   "symbol": "PG",
+   "count": 6,
    "members": 4,
-   "est_value": 80500
+   "est_value": 72500
   },
   {
-   "symbol": "PG",
+   "symbol": "HD",
    "count": 6,
    "members": 4,
    "est_value": 72500
