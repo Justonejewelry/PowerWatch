@@ -24912,20 +24912,6 @@
    "owner": "Hortig Shimie",
    "role": "See Remarks",
    "is_ceo_cfo": false,
-   "date": "2026-11-14",
-   "shares": 5642.0,
-   "price": 43.34,
-   "value": 244524,
-   "post_shares": 185671.0,
-   "plan10b51": false,
-   "key": "DOX|Hortig Shimie|2026-11-14|5642.0|43.34"
-  },
-  {
-   "symbol": "DOX",
-   "issuer": "AMDOCS LTD",
-   "owner": "Hortig Shimie",
-   "role": "See Remarks",
-   "is_ceo_cfo": false,
    "date": "2026-11-15",
    "shares": 7255.0,
    "price": 43.34,
@@ -28867,20 +28853,6 @@
    "post_shares": 5669.0,
    "plan10b51": false,
    "key": "NECB|Hom Donald S|2026-11-18|3000.0|28.4262"
-  },
-  {
-   "symbol": "DOX",
-   "issuer": "AMDOCS LTD",
-   "owner": "Hortig Shimie",
-   "role": "See Remarks",
-   "is_ceo_cfo": false,
-   "date": "2026-11-14",
-   "shares": 5642.0,
-   "price": 43.34,
-   "value": 244524,
-   "post_shares": 185671.0,
-   "plan10b51": false,
-   "key": "DOX|Hortig Shimie|2026-11-14|5642.0|43.34"
   },
   {
    "symbol": "DOX",
@@ -35496,20 +35468,6 @@
    "owner": "BARROS PHILIP RYAN SR.",
    "role": "Chief Executive Officer",
    "is_ceo_cfo": true,
-   "date": "2026-11-14",
-   "shares": 85.0,
-   "price": 35.72,
-   "value": 3036,
-   "post_shares": 160156.0,
-   "plan10b51": true,
-   "key": "ICHR|BARROS PHILIP RYAN SR.|2026-11-14|85.0|35.72"
-  },
-  {
-   "symbol": "ICHR",
-   "issuer": "ICHOR HOLDINGS, LTD.",
-   "owner": "BARROS PHILIP RYAN SR.",
-   "role": "Chief Executive Officer",
-   "is_ceo_cfo": true,
    "date": "2026-11-15",
    "shares": 73.0,
    "price": 35.72,
@@ -39675,20 +39633,6 @@
    "post_shares": 802963.0,
    "plan10b51": true,
    "key": "BRZE|Hyman Jonathan|2026-11-19|9249.0|46.43"
-  },
-  {
-   "symbol": "ICHR",
-   "issuer": "ICHOR HOLDINGS, LTD.",
-   "owner": "BARROS PHILIP RYAN SR.",
-   "role": "Chief Executive Officer",
-   "is_ceo_cfo": true,
-   "date": "2026-11-14",
-   "shares": 85.0,
-   "price": 35.72,
-   "value": 3036,
-   "post_shares": 160156.0,
-   "plan10b51": true,
-   "key": "ICHR|BARROS PHILIP RYAN SR.|2026-11-14|85.0|35.72"
   },
   {
    "symbol": "ICHR",
@@ -207776,5 +207720,5 @@
   }
  ],
  "borrow_history": {},
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

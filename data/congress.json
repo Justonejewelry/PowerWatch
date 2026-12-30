@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "U.S. House Clerk \u2014 Periodic Transaction Reports (STOCK Act)",
  "stats": {
   "ptrs_processed": 150,
@@ -71,16 +71,16 @@
    "est_value": 32000
   },
   {
-   "symbol": "KO",
+   "symbol": "AAPL",
    "count": 4,
    "members": 3,
    "est_value": 32000
   },
   {
-   "symbol": "AAPL",
-   "count": 4,
+   "symbol": "DELL",
+   "count": 3,
    "members": 3,
-   "est_value": 32000
+   "est_value": 24000
   }
  ],
  "top_sells": [
@@ -144,6 +144,17 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20035402"
+  },
+  {
+   "member": "David J. Taylor",
+   "state_dst": "OH02",
+   "symbol": "MPC",
+   "type": "Purchase",
+   "date": "2026-12-21",
+   "filed": "2026-12-28",
+   "amount_range": "$1,001 - $15,000",
+   "est_value": 8000,
+   "doc_id": "20038113"
   },
   {
    "member": "Kevin Hern",
@@ -782,17 +793,6 @@
    "amount_range": "$1,001 - $15,000",
    "est_value": 8000,
    "doc_id": "20037940"
-  },
-  {
-   "member": "Kevin Hern",
-   "state_dst": "OK01",
-   "symbol": "CDNS",
-   "type": "Sale",
-   "date": "2026-11-27",
-   "filed": "2026-12-22",
-   "amount_range": "$15,001 - $50,000",
-   "est_value": 32500,
-   "doc_id": "20038076"
   }
  ]
 }
