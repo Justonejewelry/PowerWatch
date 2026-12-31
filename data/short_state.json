@@ -4201,20 +4201,6 @@
    "key": "LZ|Miller Nicole|2026-11-17|32914.0|4.81"
   },
   {
-   "symbol": "META",
-   "issuer": "Meta Platforms, Inc.",
-   "owner": "LI SUSAN J",
-   "role": "Chief Financial Officer",
-   "is_ceo_cfo": true,
-   "date": "2026-11-15",
-   "shares": 2127.0,
-   "price": 641.69,
-   "value": 1364875,
-   "post_shares": 15346.0,
-   "plan10b51": false,
-   "key": "META|LI SUSAN J|2026-11-15|2127.0|641.69"
-  },
-  {
    "symbol": "TEAM",
    "issuer": "Atlassian Corp",
    "owner": "LIU GENE",
@@ -4871,20 +4857,6 @@
    "post_shares": 74173.0,
    "plan10b51": true,
    "key": "META|Olivan Javier|2026-11-16|408.0|640.39"
-  },
-  {
-   "symbol": "META",
-   "issuer": "Meta Platforms, Inc.",
-   "owner": "LI SUSAN J",
-   "role": "Chief Financial Officer",
-   "is_ceo_cfo": true,
-   "date": "2026-11-15",
-   "shares": 2127.0,
-   "price": 641.69,
-   "value": 1364875,
-   "post_shares": 15346.0,
-   "plan10b51": false,
-   "key": "META|LI SUSAN J|2026-11-15|2127.0|641.69"
   },
   {
    "symbol": "LZ",
@@ -24907,20 +24879,6 @@
    "key": "AOSL|Xue Bing|2026-11-18|2950.0|26.04"
   },
   {
-   "symbol": "DOX",
-   "issuer": "AMDOCS LTD",
-   "owner": "Hortig Shimie",
-   "role": "See Remarks",
-   "is_ceo_cfo": false,
-   "date": "2026-11-15",
-   "shares": 7255.0,
-   "price": 43.34,
-   "value": 314432,
-   "post_shares": 178416.0,
-   "plan10b51": false,
-   "key": "DOX|Hortig Shimie|2026-11-15|7255.0|43.34"
-  },
-  {
    "symbol": "NWN",
    "issuer": "Northwest Natural Holding Co",
    "owner": "ANDERSON DAVID HUGO",
@@ -28853,20 +28811,6 @@
    "post_shares": 5669.0,
    "plan10b51": false,
    "key": "NECB|Hom Donald S|2026-11-18|3000.0|28.4262"
-  },
-  {
-   "symbol": "DOX",
-   "issuer": "AMDOCS LTD",
-   "owner": "Hortig Shimie",
-   "role": "See Remarks",
-   "is_ceo_cfo": false,
-   "date": "2026-11-15",
-   "shares": 7255.0,
-   "price": 43.34,
-   "value": 314432,
-   "post_shares": 178416.0,
-   "plan10b51": false,
-   "key": "DOX|Hortig Shimie|2026-11-15|7255.0|43.34"
   },
   {
    "symbol": "BRZE",
@@ -35468,20 +35412,6 @@
    "owner": "BARROS PHILIP RYAN SR.",
    "role": "Chief Executive Officer",
    "is_ceo_cfo": true,
-   "date": "2026-11-15",
-   "shares": 73.0,
-   "price": 35.72,
-   "value": 2608,
-   "post_shares": 160083.0,
-   "plan10b51": true,
-   "key": "ICHR|BARROS PHILIP RYAN SR.|2026-11-15|73.0|35.72"
-  },
-  {
-   "symbol": "ICHR",
-   "issuer": "ICHOR HOLDINGS, LTD.",
-   "owner": "BARROS PHILIP RYAN SR.",
-   "role": "Chief Executive Officer",
-   "is_ceo_cfo": true,
    "date": "2026-11-18",
    "shares": 105.0,
    "price": 33.96,
@@ -39633,20 +39563,6 @@
    "post_shares": 802963.0,
    "plan10b51": true,
    "key": "BRZE|Hyman Jonathan|2026-11-19|9249.0|46.43"
-  },
-  {
-   "symbol": "ICHR",
-   "issuer": "ICHOR HOLDINGS, LTD.",
-   "owner": "BARROS PHILIP RYAN SR.",
-   "role": "Chief Executive Officer",
-   "is_ceo_cfo": true,
-   "date": "2026-11-15",
-   "shares": 73.0,
-   "price": 35.72,
-   "value": 2608,
-   "post_shares": 160083.0,
-   "plan10b51": true,
-   "key": "ICHR|BARROS PHILIP RYAN SR.|2026-11-15|73.0|35.72"
   },
   {
    "symbol": "ICHR",
@@ -207720,5 +207636,5 @@
   }
  ],
  "borrow_history": {},
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
