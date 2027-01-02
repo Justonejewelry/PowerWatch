@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "version": 2,
  "legs": {
   "insider_sells": {
@@ -8,8 +8,8 @@
     "2026-12-31"
    ],
    "filings_scanned": 566,
-   "sell_txns_in_window": 13765,
-   "clusters_found": 445,
+   "sell_txns_in_window": 12890,
+   "clusters_found": 384,
    "note": "SEC Form 4 code-S sales, 10b5-1 excluded, rolling 30-day cluster window. Confirmation only \u2014 never a standalone trigger (report \u00a71)."
   },
   "finra_short_interest": {
@@ -26,8 +26,8 @@
   },
   "threshold_list": {
    "status": "live",
-   "date": "2026-12-30",
-   "count": 84,
+   "date": "2026-12-31",
+   "count": 80,
    "note": "Reg SHO threshold list: >=10k shares failed AND >=0.5% of shares outstanding for 5 consecutive settlement days. Risk flag only \u2014 persistent fails historically precede POSITIVE returns (report \u00a72)."
   },
   "prices": {
@@ -581,190 +581,6 @@
    "squeeze_detail": []
   },
   {
-   "symbol": "ALEC",
-   "issuer": "Alector, Inc.",
-   "score": 5,
-   "insider": {
-    "score": 5,
-    "detail": {
-     "cluster_ge3": true,
-     "opportunistic": null,
-     "big_pct_of_holdings": false,
-     "value_ge_250k": true,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": true
-    },
-    "cluster": {
-     "symbol": "ALEC",
-     "issuer": "Alector, Inc.",
-     "n_insiders": 3,
-     "total_value": 395630,
-     "max_pct_holdings_sold": 9.9,
-     "any_ceo_cfo": true,
-     "sellers": [
-      {
-       "owner": "Rosenthal Arnon",
-       "role": "Chief Executive Officer",
-       "value": 243530
-      },
-      {
-       "owner": "Berkley Neil Lindsay",
-       "role": "CFO & Chief Business Officer",
-       "value": 115318
-      },
-      {
-       "owner": "Wong-Sarad Grace",
-       "role": "Principal Accounting Officer",
-       "value": 36782
-      }
-     ],
-     "first_date": "2026-12-02",
-     "last_date": "2026-12-02"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 2.82,
-    "sma50": 2.71,
-    "sma50_rising": true,
-    "vs_sma50_pct": 4.1,
-    "vs_sma200_pct": 28.3,
-    "rsi": 43.9,
-    "rsi70_streak": 0,
-    "mom_1m_pct": 0.7,
-    "mom_3m_pct": 51.6,
-    "mom_6m_pct": 36.9,
-    "extended_context": true,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": true
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "tradability",
-     "status": "block",
-     "detail": "price $2.82 < $5 \u2014 outside the tradable short book"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "blocked",
-   "squeeze_score": 0,
-   "squeeze_detail": [
-    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
-   ]
-  },
-  {
-   "symbol": "APH",
-   "issuer": "AMPHENOL CORP /DE/",
-   "score": 5,
-   "insider": {
-    "score": 5,
-    "detail": {
-     "cluster_ge3": true,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": false,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "APH",
-     "issuer": "AMPHENOL CORP /DE/",
-     "n_insiders": 3,
-     "total_value": 49569118,
-     "max_pct_holdings_sold": 100.0,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Straub Peter",
-       "role": "President, ISS Division",
-       "value": 21256500
-      },
-      {
-       "owner": "Silverman David M",
-       "role": "EVP, Human Resources",
-       "value": 19966008
-      },
-      {
-       "owner": "Ivas Michael R.",
-       "role": "VP & Corporate Controller",
-       "value": 8346610
-      }
-     ],
-     "first_date": "2026-12-02",
-     "last_date": "2026-12-03"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 76.04,
-    "sma50": 77.28,
-    "sma50_rising": false,
-    "vs_sma50_pct": -1.6,
-    "vs_sma200_pct": -0.6,
-    "rsi": 47.2,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -9.3,
-    "mom_3m_pct": -11.2,
-    "mom_6m_pct": -7.6,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "watch",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
    "symbol": "ARE",
    "issuer": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
    "score": 5,
@@ -946,6 +762,369 @@
    ]
   },
   {
+   "symbol": "CDRE",
+   "issuer": "Cadre Holdings, Inc.",
+   "score": 5,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "CDRE",
+     "issuer": "Cadre Holdings, Inc.",
+     "n_insiders": 1,
+     "total_value": 1831544,
+     "max_pct_holdings_sold": 27.3,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "Williams Brad",
+       "role": "PRESIDENT",
+       "value": 1831544
+      }
+     ],
+     "first_date": "2026-12-16",
+     "last_date": "2026-12-16"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 30.52,
+    "sma50": 31.6,
+    "sma50_rising": true,
+    "vs_sma50_pct": -3.4,
+    "vs_sma200_pct": 1.1,
+    "rsi": 42.6,
+    "rsi70_streak": 0,
+    "mom_1m_pct": -1.5,
+    "mom_3m_pct": 22.0,
+    "mom_6m_pct": 3.7,
+    "extended_context": false,
+    "breakdown": true,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": true
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "watch",
+   "squeeze_score": 0,
+   "squeeze_detail": [
+    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
+   ]
+  },
+  {
+   "symbol": "CGEM",
+   "issuer": "Cullinan Therapeutics, Inc.",
+   "score": 5,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": true,
+     "opportunistic": null,
+     "big_pct_of_holdings": false,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "CGEM",
+     "issuer": "Cullinan Therapeutics, Inc.",
+     "n_insiders": 4,
+     "total_value": 501858,
+     "max_pct_holdings_sold": 7.7,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "AHMED NADIM",
+       "role": "President and CEO",
+       "value": 208606
+      },
+      {
+       "owner": "Jones Jeffrey Alan",
+       "role": "Chief Medical Officer",
+       "value": 116208
+      },
+      {
+       "owner": "Michaelson Jennifer",
+       "role": "Chief Scientific Officer",
+       "value": 88932
+      },
+      {
+       "owner": "SUMER JACQUELYN L",
+       "role": "Chief Legal Officer",
+       "value": 88112
+      }
+     ],
+     "first_date": "2026-12-18",
+     "last_date": "2026-12-23"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 7.06,
+    "sma50": 10.78,
+    "sma50_rising": false,
+    "vs_sma50_pct": -34.5,
+    "vs_sma200_pct": -53.3,
+    "rsi": 27.8,
+    "rsi70_streak": 0,
+    "mom_1m_pct": -38.4,
+    "mom_3m_pct": -51.4,
+    "mom_6m_pct": -60.0,
+    "extended_context": false,
+    "breakdown": true,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "watch",
+   "squeeze_score": 0,
+   "squeeze_detail": []
+  },
+  {
+   "symbol": "CHPT",
+   "issuer": "ChargePoint Holdings, Inc.",
+   "score": 5,
+   "insider": {
+    "score": 5,
+    "detail": {
+     "cluster_ge3": true,
+     "opportunistic": null,
+     "big_pct_of_holdings": false,
+     "value_ge_250k": true,
+     "selling_into_strength": true,
+     "ceo_cfo_selling": true
+    },
+    "cluster": {
+     "symbol": "CHPT",
+     "issuer": "ChargePoint Holdings, Inc.",
+     "n_insiders": 4,
+     "total_value": 353428,
+     "max_pct_holdings_sold": 8.5,
+     "any_ceo_cfo": true,
+     "sellers": [
+      {
+       "owner": "Singh Jagdeep CA",
+       "role": "CCXO",
+       "value": 120714
+      },
+      {
+       "owner": "Khetani Mansi",
+       "role": "CFO",
+       "value": 107060
+      },
+      {
+       "owner": "Batill Eric",
+       "role": "General Counsel",
+       "value": 93458
+      },
+      {
+       "owner": "Novruzova Natella Fakhradovna",
+       "role": "CAO",
+       "value": 32196
+      }
+     ],
+     "first_date": "2026-12-22",
+     "last_date": "2026-12-22"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 11.21,
+    "sma50": 10.02,
+    "sma50_rising": true,
+    "vs_sma50_pct": 11.9,
+    "vs_sma200_pct": 48.8,
+    "rsi": 54.3,
+    "rsi70_streak": 0,
+    "mom_1m_pct": 17.1,
+    "mom_3m_pct": 9.9,
+    "mom_6m_pct": 88.1,
+    "extended_context": true,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "blocked",
+   "squeeze_score": 0,
+   "squeeze_detail": []
+  },
+  {
+   "symbol": "CIFR",
+   "issuer": "Cipher Digital Inc.",
+   "score": 5,
+   "insider": {
+    "score": 3,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": false,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "CIFR",
+     "issuer": "Cipher Digital Inc.",
+     "n_insiders": 2,
+     "total_value": 1790150,
+     "max_pct_holdings_sold": 29.4,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "Kelly Patrick Arthur",
+       "role": "Co-President and COO",
+       "value": 1492000
+      },
+      {
+       "owner": "Newsome James E",
+       "role": "Director",
+       "value": 298150
+      }
+     ],
+     "first_date": "2026-12-21",
+     "last_date": "2026-12-23"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 6.22,
+    "sma50": 6.94,
+    "sma50_rising": false,
+    "vs_sma50_pct": -10.3,
+    "vs_sma200_pct": -60.6,
+    "rsi": 42.8,
+    "rsi70_streak": 0,
+    "mom_1m_pct": -9.5,
+    "mom_3m_pct": -59.8,
+    "mom_6m_pct": -69.0,
+    "extended_context": false,
+    "breakdown": true,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": true
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "pass",
+     "detail": "not shorting into a rising trend"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "watch",
+   "squeeze_score": 0,
+   "squeeze_detail": [
+    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
+   ]
+  },
+  {
    "symbol": "A",
    "issuer": "AGILENT TECHNOLOGIES, INC.",
    "score": 4,
@@ -1025,89 +1204,6 @@
    "status": "blocked",
    "squeeze_score": 0,
    "squeeze_detail": []
-  },
-  {
-   "symbol": "ACU",
-   "issuer": "ACME UNITED CORP",
-   "score": 4,
-   "insider": {
-    "score": 4,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "ACU",
-     "issuer": "ACME UNITED CORP",
-     "n_insiders": 1,
-     "total_value": 404196,
-     "max_pct_holdings_sold": 100.0,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Davidson Rex Lynn",
-       "role": "Director",
-       "value": 404196
-      }
-     ],
-     "first_date": "2026-12-02",
-     "last_date": "2026-12-02"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 64.33,
-    "sma50": 66.37,
-    "sma50_rising": true,
-    "vs_sma50_pct": -3.1,
-    "vs_sma200_pct": 16.7,
-    "rsi": 46.4,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -3.4,
-    "mom_3m_pct": 1.9,
-    "mom_6m_pct": 35.1,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": true
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "watch",
-   "squeeze_score": 0,
-   "squeeze_detail": [
-    "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
-   ]
   },
   {
    "symbol": "AGLT",
@@ -1550,8 +1646,8 @@
     "cluster": {
      "symbol": "ATRC",
      "issuer": "AtriCure, Inc.",
-     "n_insiders": 2,
-     "total_value": 1353480,
+     "n_insiders": 1,
+     "total_value": 696000,
      "max_pct_holdings_sold": 34.0,
      "any_ceo_cfo": false,
      "sellers": [
@@ -1559,14 +1655,9 @@
        "owner": "Telman Deborah H",
        "role": "Director",
        "value": 696000
-      },
-      {
-       "owner": "Doraiswamy Vinayak",
-       "role": "Chief Scientific Officer",
-       "value": 657480
       }
      ],
-     "first_date": "2026-12-02",
+     "first_date": "2026-12-11",
      "last_date": "2026-12-11"
     }
    },
@@ -1620,6 +1711,87 @@
    "squeeze_detail": [
     "TTM volatility compression active (coiled \u2014 breakout risk both ways)"
    ]
+  },
+  {
+   "symbol": "CME",
+   "issuer": "CME GROUP INC.",
+   "score": 4,
+   "insider": {
+    "score": 4,
+    "detail": {
+     "cluster_ge3": false,
+     "opportunistic": null,
+     "big_pct_of_holdings": true,
+     "value_ge_250k": true,
+     "selling_into_strength": true,
+     "ceo_cfo_selling": false
+    },
+    "cluster": {
+     "symbol": "CME",
+     "issuer": "CME GROUP INC.",
+     "n_insiders": 1,
+     "total_value": 4052034,
+     "max_pct_holdings_sold": 65.0,
+     "any_ceo_cfo": false,
+     "sellers": [
+      {
+       "owner": "McCourt Timothy Francis",
+       "role": "Sr MD Global Head Equity & FX",
+       "value": 4052034
+      }
+     ],
+     "first_date": "2026-12-14",
+     "last_date": "2026-12-14"
+    }
+   },
+   "si": null,
+   "borrow": null,
+   "crowd_points": 0,
+   "crowd_points_raw": 0,
+   "fund_put": null,
+   "congress_sells": null,
+   "on_threshold_list": false,
+   "tech": {
+    "price": 323.8,
+    "sma50": 312.17,
+    "sma50_rising": true,
+    "vs_sma50_pct": 3.7,
+    "vs_sma200_pct": 14.5,
+    "rsi": 62.4,
+    "rsi70_streak": 0,
+    "mom_1m_pct": 1.6,
+    "mom_3m_pct": 22.1,
+    "mom_6m_pct": 36.9,
+    "extended_context": false,
+    "breakdown": false,
+    "breakdown_volume_surge": false,
+    "ttm_squeeze_on": false
+   },
+   "gates": [
+    {
+     "gate": "crowding",
+     "status": "unknown",
+     "detail": "no FINRA short-interest data for this name yet"
+    },
+    {
+     "gate": "borrow",
+     "status": "unknown",
+     "detail": "borrow fee not available yet (IBKR leg pending)"
+    },
+    {
+     "gate": "trend",
+     "status": "block",
+     "detail": "price above a RISING 50-day average \u2014 never short strength"
+    },
+    {
+     "gate": "catalyst",
+     "status": "unknown",
+     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
+    }
+   ],
+   "status": "blocked",
+   "squeeze_score": 0,
+   "squeeze_detail": []
   },
   {
    "symbol": "ABX",
@@ -2045,173 +2217,6 @@
     }
    ],
    "status": "blocked",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
-   "symbol": "ALRM",
-   "issuer": "Alarm.com Holdings, Inc.",
-   "score": 3,
-   "insider": {
-    "score": 3,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": false,
-     "selling_into_strength": true,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "ALRM",
-     "issuer": "Alarm.com Holdings, Inc.",
-     "n_insiders": 1,
-     "total_value": 203490,
-     "max_pct_holdings_sold": 27.7,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "Evans Stephen C.",
-       "role": "Director",
-       "value": 203490
-      }
-     ],
-     "first_date": "2026-12-14",
-     "last_date": "2026-12-14"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 64.59,
-    "sma50": 65.76,
-    "sma50_rising": true,
-    "vs_sma50_pct": -1.8,
-    "vs_sma200_pct": 19.8,
-    "rsi": 46.3,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -4.9,
-    "mom_3m_pct": 17.7,
-    "mom_6m_pct": 30.0,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "evidence",
-   "squeeze_score": 0,
-   "squeeze_detail": []
-  },
-  {
-   "symbol": "ARR",
-   "issuer": "Armour Residential REIT, Inc.",
-   "score": 3,
-   "insider": {
-    "score": 3,
-    "detail": {
-     "cluster_ge3": false,
-     "opportunistic": null,
-     "big_pct_of_holdings": true,
-     "value_ge_250k": true,
-     "selling_into_strength": false,
-     "ceo_cfo_selling": false
-    },
-    "cluster": {
-     "symbol": "ARR",
-     "issuer": "Armour Residential REIT, Inc.",
-     "n_insiders": 2,
-     "total_value": 389038,
-     "max_pct_holdings_sold": 72.9,
-     "any_ceo_cfo": false,
-     "sellers": [
-      {
-       "owner": "PAPERIN STEWART J",
-       "role": "Director",
-       "value": 232976
-      },
-      {
-       "owner": "Behar Z Jamie",
-       "role": "Director",
-       "value": 156062
-      }
-     ],
-     "first_date": "2026-12-18",
-     "last_date": "2026-12-23"
-    }
-   },
-   "si": null,
-   "borrow": null,
-   "crowd_points": 0,
-   "crowd_points_raw": 0,
-   "fund_put": null,
-   "congress_sells": null,
-   "on_threshold_list": false,
-   "tech": {
-    "price": 11.58,
-    "sma50": 11.92,
-    "sma50_rising": false,
-    "vs_sma50_pct": -2.8,
-    "vs_sma200_pct": -23.9,
-    "rsi": 45.3,
-    "rsi70_streak": 0,
-    "mom_1m_pct": -1.4,
-    "mom_3m_pct": -16.1,
-    "mom_6m_pct": -32.4,
-    "extended_context": false,
-    "breakdown": false,
-    "breakdown_volume_surge": false,
-    "ttm_squeeze_on": false
-   },
-   "gates": [
-    {
-     "gate": "crowding",
-     "status": "unknown",
-     "detail": "no FINRA short-interest data for this name yet"
-    },
-    {
-     "gate": "borrow",
-     "status": "unknown",
-     "detail": "borrow fee not available yet (IBKR leg pending)"
-    },
-    {
-     "gate": "trend",
-     "status": "pass",
-     "detail": "not shorting into a rising trend"
-    },
-    {
-     "gate": "catalyst",
-     "status": "unknown",
-     "detail": "next earnings date not available from free sources \u2014 verify manually; no naked short within 5 trading days of earnings (report \u00a79)"
-    }
-   ],
-   "status": "evidence",
    "squeeze_score": 0,
    "squeeze_detail": []
   }
